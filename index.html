@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الدليل الذهبي وخطة الإنقاذ — اللغة العربية | الشهادة الإعدادية 2026/2027</title>
+<meta name="description" content="دليل تفاعلي لفهم الورقة الامتحانية بنظام البوكليت، وإتقان نوعيات الأسئلة في الفروع الستة، وإدارة الوقت حتى لجنة السبت 16 يناير 2027م.">
+<!-- Android / تطبيقات الويب -->
+<meta name="theme-color" content="#3E5C50">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<!-- iPhone / iPad: إضافة إلى الشاشة الرئيسية -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="الدليل الذهبي">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="scrollBar"></div>
+
+<!-- ==================== التنقل ==================== -->
+<nav class="nav">
+  <div class="brand">الدليل الذهبي <span>الشهادة الإعدادية</span></div>
+  <div class="nav-links">
+    <a href="#intro">المقدمة</a>
+    <a href="#s1">تشريح الورقة</a>
+    <a href="#s2">الفروع الستة</a>
+    <a href="#s3">خطة الإنقاذ</a>
+    <a href="#s4">داخل اللجنة</a>
+  </div>
+  <div class="nav-actions">
+    <span id="taskBadge">إنجازك <b>0/40</b></span>
+    <button class="btn-print" onclick="window.print()">طباعة / PDF</button>
+  </div>
+</nav>
+
+<!-- ==================== البطل ==================== -->
+<header class="hero">
+  <div class="republic"><span class="ln"></span> جمهورية مصر العربية — التعليم العام | الشهادة الإعدادية | الفصل الدراسي الأول 2026 / 2027 م <span class="ln"></span></div>
+  <div class="co-badge">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M5 10.5V15c0 1.5 3.1 3.5 7 3.5s7-2 7-3.5v-4.5"/></svg>
+    الإرشاد الطلابي — لجنة الشهادة الإعدادية
+  </div>
+  <h1>الدليل الذهبي <span class="gold">وخطة الإنقاذ</span><br>في اللغة العربية</h1>
+  <div class="subtitle">الشهادة الإعدادية — الفصل الدراسي الأول 2026 / 2027 م</div>
+  <p class="motto">دليلك العملي لفهم الورقة الامتحانية (نظام البوكليت)، وإتقان نوعيات الأسئلة، وإدارة الوقت حتى لجنة السبت 16 يناير 2027م</p>
+  <div class="meta">الصف الثالث الإعدادي — المادة والمنهج: اللغة العربية (المنهج المطور) — الجمهور المستهدف: الطلاب وأولياء الأمور</div>
+
+  <div class="countdown-card">
+    <div class="cd-tag">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      بطاقة موعد ومواصفات الامتحان الرسمي — العدّ التنازلي
+    </div>
+    <div class="cd-date">السبت 16 يناير 2027م</div>
+    <div id="countdown"></div>
+    <div class="cd-static">
+      <span class="pill">9:00 – 11:30 ص — زمن اللجنة (ساعتان ونصف)</span>
+      <span class="pill">40 الدرجة الكلية</span>
+      <span class="pill">27 سؤالًا (موضوعي ومقالي)</span>
+      <span class="pill">10 صفحات كراسة البوكليت</span>
+      <span class="pill warm">الإملاء: 11:10 – 11:30 ص (آخر 20 دقيقة)</span>
+    </div>
+  </div>
+
+  <button class="btn-start" id="startPlan" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+    <span>ابدأ مذاكرة من الآن<span class="bs-sub">خطة مخصصة لك خلال 30 ثانية — وفق مستواك والوقت المتبقي</span></span>
+  </button>
+
+  <div class="benefits">
+    <div class="ben"><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h7a3 3 0 013 3v11a2.5 2.5 0 00-2.5-2.5H4z"/><path d="M20 5h-3a3 3 0 00-3 3v11a2.5 2.5 0 012.5-2.5H20z"/></svg></span><span>فهم الورقة الامتحانية</span></div>
+    <div class="ben"><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.2 8.3-8 9.5C7.2 20.3 4 16.5 4 12V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span><span>تجنّب الفخاخ</span></div>
+    <div class="ben"><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span><span>خطة إنقاذ 27 يومًا</span></div>
+  </div>
+</header>
+
+<!-- ==================== المقدمة ==================== -->
+<section class="block" id="intro" style="--sec:#3E5C50">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-tag">مقدمة الدليل</span><span class="sec-no">كيف تستفيدان منه؟</span></div>
+    <h2 class="sec-title reveal">كيف تستفيدان من هذا الدليل؟</h2>
+    <div class="sec-rule reveal"></div>
+
+    <div class="who">
+      <div class="who-card student reveal">
+        <div class="wh"><span class="av"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.3-3.4 4.2-5 7.5-5s6.2 1.6 7.5 5"/></svg></span> للطالب</div>
+        <ul>
+          <li><b>حوّل الدليل إلى لعبة إنجاز يومية:</b> افتح الصفحات وضِع علامة ✓ في مربع كل يوم بعد إتمام مهمته.</li>
+          <li><b>60 دقيقة فقط في اليوم</b> كافية وفق خطة الإنقاذ — لا ضغط ولا إرهاق، بل خطوة ثابتة كل يوم.</li>
+          <li><b>ركّز على «دفتر الأخطاء»:</b> الخطأ الذي تصححه اليوم لا يتكرر غدًا — هذه أسرار الدرجة النهائية.</li>
+          <li><b>راجع صندوق «انتبه للفخ!»</b> قبل كل محاولة تدريب؛ هناك تُكسب الدرجات وتُفقد هناك.</li>
+        </ul>
+        <div class="foot">هدفك: التقدم بثبات من اليوم الأول حتى لجنة 16 يناير</div>
+      </div>
+
+      <div class="who-card parent reveal d1">
+        <div class="wh"><span class="av"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20v-1a5 5 0 015-5h2a5 5 0 015 5v1"/><circle cx="10" cy="7" r="3.2"/><path d="M17 11.5a3 3 0 015.5 1.6V15"/></svg></span> لولي الأمر</div>
+        <ul>
+          <li><b>5 دقائق أسبوعيًا فقط:</b> تصفح مع ابنك إنجاز الأسبوع في شريط «إنجاز الأسبوع» أسفل كل جدول.</li>
+          <li><b>تابع الأخطاء لا الدرجات:</b> اسأل: «ما الخطأ الذي صححته هذا الأسبوع؟» بدل السؤال عن الدرجة.</li>
+          <li><b>امدح الاستمرار:</b> اليوم الذي أنجز فيه مهمته يستحق مديحًا مباشرًا — الثقة نصف النجاح.</li>
+          <li><b>لا تُدخل الامتحان لبيتك:</b> هدوء المنزل ليلة الامتحان أهم من أي مراجعة إضافية.</li>
+        </ul>
+        <div class="foot">دورك: تسلية وطمأنينة ومساندة — لا ضغط ولا استجواب</div>
+      </div>
+    </div>
+
+    <h3 class="blk reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6v3H9z"/><path d="M10 5.5H6.5A1.5 1.5 0 005 7v12.5A1.5 1.5 0 006.5 21h11a1.5 1.5 0 001.5-1.5V7a1.5 1.5 0 00-1.5-1.5H14"/><path d="M9 12h6M9 16h4"/></svg></span> محتويات الدليل وخارطة الطريق</h3>
+
+    <div class="roadmap">
+      <a class="rm reveal" href="#s1" style="--rc:#3E5C50"><span class="no">١</span><span class="tx"><b>تشريح الورقة الامتحانية ونظام البوكليت</b><span>كيف تفكر اللجنة والمصحح؟ — الأرقام والقواعد الذهبية للكراسة</span></span></a>
+      <a class="rm reveal d1" href="#s2" style="--rc:#9C6F44"><span class="no">٢</span><span class="tx"><b>دليل التعامل الذكي مع نوعية الأسئلة في الفروع الستة</b><span>كيف تحصد الدرجة النهائية؟ — خطوات وفخاخ ومعايير تصحيح لكل فرع</span></span></a>
+      <a class="rm reveal d2" href="#s3" style="--rc:#4E7B6A"><span class="no">٣</span><span class="tx"><b>خطة الإنقاذ الشاملة — 4 أسابيع (27 يومًا)</b><span>خطة ليلة الامتحان + خطة الطوارئ (7 أيام) بقواعد 20/80</span></span></a>
+      <a class="rm reveal d3" href="#s4" style="--rc:#57635C"><span class="no">٤</span><span class="tx"><b>خريطة إدارة الوقت داخل لجنة الامتحان</b><span>150 دقيقة بالدقيقة + قائمة تحقق الحقيبة</span></span></a>
+    </div>
+
+    <div class="trust reveal">
+      <div class="tt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.5v5c0 4-2.8 7.5-7 8.5-4.2-1-7-4.5-7-8.5v-5z"/></svg> رسالة ثقة للطالب وولي الأمر</div>
+      <p>الامتحان في نظام البوكليت الجديد لا يعتمد على الحفظ الأصم، بل يكافئ الفهم المنظم، والانتباه لفخاخ النحو والإملاء، وإدارة الوقت بهدوء. التزامك بساعة إلى ساعة ونصف يوميًا وفق هذا الدليل كفيل بتحقيق الدرجة النهائية بإذن الله.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== القسم الأول ==================== -->
+<section class="block" id="s1" style="--sec:#3E5C50">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-tag">القسم الأول</span><span class="sec-no">01</span></div>
+    <h2 class="sec-title reveal">تشريح الورقة الامتحانية ونظام البوكليت</h2>
+    <p class="sec-q reveal">كيف تفكر اللجنة والمصحح؟</p>
+    <p class="sec-lede reveal">قبل أن تبدأ المذاكرة، يجب أن تعرف «خريطة الامتحان» التي يضع على أساسها الموجهون الأسئلة ويصحح وفقها المصححون. يجمع امتحان الشهادة الإعدادية بنظام البوكليت بين الدقة الموضوعية والمهارة المقالية في كراسة موحدة من <b>10 صفحات</b>.</p>
+    <div class="sec-rule reveal"></div>
+
+    <h3 class="blk reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg></span> بطاقة مواصفات الامتحان بالأرقام</h3>
+
+    <div class="kpis">
+      <div class="kpi" style="--k:#3E5C50"><div class="num" data-value="27">27</div><div class="lb">سؤالًا — إجمالي أسئلة الكراسة</div><span class="pill">موضوعي ومقالي</span></div>
+      <div class="kpi" style="--k:#4E7B6A"><div class="num" data-value="12">12</div><div class="lb">سؤال اختيار من متعدد</div><span class="pill">12 درجة | 30%</span></div>
+      <div class="kpi" style="--k:#C08552"><div class="num" data-value="15">15</div><div class="lb">سؤال أسئلة مقالية</div><span class="pill">28 درجة | 70%</span></div>
+      <div class="kpi" style="--k:#3E5C50"><div class="num" data-value="40">40</div><div class="lb">الدرجة الكلية للورقة</div><span class="pill">الكراسة 10 صفحات</span></div>
+    </div>
+
+    <h3 class="blk reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.5 4"/></svg></span> المخططات الدائرية: نوع الأسئلة والمستويات المعرفية</h3>
+
+    <div class="donuts">
+      <div class="donut-card reveal">
+        <h4>نسبة الأسئلة في الورقة</h4>
+        <svg class="donut-svg" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="40" fill="none" stroke="#EAEEE6" stroke-width="26"/>
+          <circle class="seg" cx="50" cy="50" r="40" stroke="#3E5C50" data-dash="175.9"/>
+          <circle class="seg" cx="50" cy="50" r="40" stroke="#4E7B6A" data-dash="75.4" stroke-dashoffset="-175.9"/>
+          <text class="ctr-num" x="50" y="48" text-anchor="middle">27</text>
+          <text class="ctr-lb" x="50" y="64" text-anchor="middle">سؤالًا</text>
+        </svg>
+        <div class="legend">
+          <span class="lg"><span class="sw" style="background:#3E5C50"></span> مقالي <b>70%</b> — 15 سؤالًا</span>
+          <span class="lg"><span class="sw" style="background:#4E7B6A"></span> اختيار من متعدد <b>30%</b> — 12 سؤالًا</span>
+        </div>
+      </div>
+
+      <div class="donut-card reveal d1">
+        <h4>توزيع المستويات المعرفية في الورقة</h4>
+        <svg class="donut-svg" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="40" fill="none" stroke="#EAEEE6" stroke-width="26"/>
+          <circle class="seg" cx="50" cy="50" r="40" stroke="#3E5C50" data-dash="106.8"/>
+          <circle class="seg" cx="50" cy="50" r="40" stroke="#4E7B6A" data-dash="62.8" stroke-dashoffset="-106.8"/>
+          <circle class="seg" cx="50" cy="50" r="40" stroke="#C08552" data-dash="44" stroke-dashoffset="-169.6"/>
+          <circle class="seg" cx="50" cy="50" r="40" stroke="#9DA89C" data-dash="37.7" stroke-dashoffset="-213.6"/>
+          <text class="ctr-num" x="50" y="48" text-anchor="middle">40</text>
+          <text class="ctr-lb" x="50" y="64" text-anchor="middle">درجة</text>
+        </svg>
+        <div class="legend">
+          <span class="lg"><span class="sw" style="background:#3E5C50"></span> الفهم <b>42.5%</b> (17)</span>
+          <span class="lg"><span class="sw" style="background:#4E7B6A"></span> التطبيق <b>25%</b> (10)</span>
+          <span class="lg"><span class="sw" style="background:#C08552"></span> المستويات العليا <b>17.5%</b> (7)</span>
+          <span class="lg"><span class="sw" style="background:#9DA89C"></span> التذكر <b>15%</b> (6)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="note reveal" style="margin-top:22px">
+      <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 00-3.5 10.9c.5.4.8 1 .8 1.6V17h5.4v-1.5c0-.6.3-1.2.8-1.6A6 6 0 0012 3z"/><path d="M10 20.5h4"/></svg> قراءة سريعة للصورة</div>
+      الأسئلة المقالية تحمل 70% من الدرجة (28 درجة) أي <b>ثلاثة أرباع الامتحان</b>، ومستوى «الفهم» وحده يمثل 17 درجة — فالمفتاح هو الفهم المنظم لا الحفظ الأصم.
+    </div>
+
+    <h3 class="blk reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 10v10"/></svg></span> جدول توزيع الدرجات وأرقام الأسئلة على الفروع الستة</h3>
+    <p class="sec-lede reveal" style="margin-top:-8px">لُحظ الدرجة في كل فرع: عمود «التوزيع» يبيّن أين تتركز الدرجات الكبرى في الورقة الامتحانية.</p>
+
+    <div class="tbl-wrap reveal">
+      <table class="t">
+        <thead>
+          <tr><th>الفرع</th><th>أرقام الأسئلة</th><th class="c">الدرجة</th><th>التوزيع</th><th>تفصيل البنية الامتحانية</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="num-cell">التعبير</td><td>س 1 – 2</td><td class="c"><b>7</b></td>
+            <td><div class="bar"><div class="track"><div class="fill" style="--w:64%;--bv:#3E5C50"></div></div></div></td>
+            <td>وظيفي إجباري (3 درجات) + إبداعي اختياري من موضوعين (4 درجات).</td></tr>
+          <tr><td class="num-cell">القراءة</td><td>س 3 – 10</td><td class="c"><b>11</b></td>
+            <td><div class="bar"><div class="track"><div class="fill" style="--w:100%;--bv:#4E7B6A"></div></div></div></td>
+            <td>نص قراءة أول (6 درجات) + نص قراءة ثانٍ (5 درجات) — كل منهما نحو 5 أسطر.</td></tr>
+          <tr><td class="num-cell">النصوص</td><td>س 11 – 18</td><td class="c"><b>10</b></td>
+            <td><div class="bar"><div class="track"><div class="fill" style="--w:91%;--bv:#4E7B6A"></div></div></div></td>
+            <td>نص نثري إجباري (5 درجات) + نص شعري إجباري (5 درجات).</td></tr>
+          <tr><td class="num-cell">النحو</td><td>س 19 – 24</td><td class="c"><b>8</b></td>
+            <td><div class="bar"><div class="track"><div class="fill" style="--w:73%;--bv:#C08552"></div></div></div></td>
+            <td>قطعة أدبية (3–5 أسطر) تقيس المشتقات الستة والثوابت الإعرابية التراكمية.</td></tr>
+          <tr><td class="num-cell">الخط العربي</td><td>س 25 – 26</td><td class="c"><b>2</b></td>
+            <td><div class="bar"><div class="track"><div class="fill" style="--w:18%;--bv:#57635C"></div></div></div></td>
+            <td>جملة واحدة تُكتب بخط النسخ مرة (درجة) وبخط الرقعة مرة أخرى (درجة).</td></tr>
+          <tr><td class="num-cell">الإملاء</td><td>س 27</td><td class="c"><b>2</b></td>
+            <td><div class="bar"><div class="track"><div class="fill" style="--w:18%;--bv:#9C6F44"></div></div></div></td>
+            <td>فقرة إملائية تُملَى في آخر 20 دقيقة (11:10 – 11:30 ص) على القواعد الأربع.</td></tr>
+          <tr class="total"><td>الإجمالي العام</td><td>27 سؤالًا</td><td class="c">40 درجة</td>
+            <td colspan="2">كراسة بوكليت (10 صفحات) — 30% اختيار من متعدد + 70% مقالي.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-2" style="margin-top:22px">
+      <div class="note cool reveal">
+        <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.2 8.3-8 9.5C7.2 20.3 4 16.5 4 12V7l8-4z"/></svg> أين تتركز الدرجات؟</div>
+        القراءة + النصوص = <b>21 درجة</b> (أكثر من نصف الامتحان)، ثم النحو والتعبير معًا = <b>15 درجة</b>. ركّز وقتك هناك أولًا.
+      </div>
+      <div class="note cool reveal d1">
+        <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> أرقام سريعة للحفظ</div>
+        <b>12</b> سؤال اختيار من متعدد = 12 درجة فقط (دقيقة لكل سؤال تقريبًا)، و<b>15</b> مقالة = 28 درجة قلب الامتحان.
+      </div>
+    </div>
+
+    <h3 class="blk reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4L7.5 16.8l.9-5L4.8 8.3l5-.7z"/></svg></span> قواعد ذهبية للتعامل مع كراسة البوكليت (10 صفحات)</h3>
+    <p class="sec-lede reveal" style="margin-top:-8px">اربط هذه القواعد في ذهنك قبل دخول اللجنة — فقد تُكسبك أو تُفقدك درجات كاملة دون أن تخطأ في المحتوى.</p>
+
+    <div class="duo">
+      <div class="do-box reveal">
+        <div class="bh"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg> افعل ✓</div>
+        <ul>
+          <li><b>راجع الكراسة والبيانات</b> اكتب بياناتك (الاسم، رقم الجلوس، المدرسة) أسفل الصفحة الأولى فقط، وتأكد فور تسلم الكراسة من اكتمال صفحاتها العشر (10 صفحات) ووضوح الطباعة قبل البدء.</li>
+          <li><b>القلم الجاف الأزرق</b> استخدمه في جميع الإجابات بخط واضح ومقروء.</li>
+          <li><b>عند الخطأ: اشطب بخط أفقي واحد أنيق</b> واكتب الصواب بجواره — هذا هو الأسلوب المعتمد.</li>
+          <li><b>الاختيار من متعدد: ظلّل دائرة واحدة فقط</b> بوضوح تام.</li>
+          <li><b>استثمر الصفحة العاشرة (10)</b> كمسودة رسمية غير مُصححة لتخطيط أفكار التعبير وتجربة الإعراب قبل نقله.</li>
+        </ul>
+      </div>
+      <div class="avoid-box reveal d1">
+        <div class="bh"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg> احذر ✗</div>
+        <ul>
+          <li><b>مزيل (كوريكتور) أو قلم رصاص</b> ممنوع منعًا باتًا في الإجابة — اتركه في المنزل.</li>
+          <li><b>تظليل دائرتين</b> في نفس سؤال الاختيار يُلغي درجة السؤال فورًا.</li>
+          <li><b>أي علامة أو رمز أو توقيع</b> يدل على شخصيتك داخل الكراسة — ممنوع تمامًا.</li>
+          <li><b>فصل أي ورقة</b> من أوراق الكراسة — اتركها كما هي حتى النهاية.</li>
+          <li><b>الكتابة خارج المساحات والأسطر</b> المخصصة لكل سؤال مقالي.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-top:20px">
+      <div class="note reveal">
+        <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg> مسرد داخل اللجنة</div>
+        الصفحة 10 = مساحتك الرسمية للتجربة: خطّط فيها أفكار التعبير الإبداعي، واكتب فيها مسودة الإعراب، ثم انقل النقيح إلى مكانه.
+      </div>
+      <div class="note reveal d1">
+        <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.2 8.3-8 9.5C7.2 20.3 4 16.5 4 12V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg> قاعدة التسلسل</div>
+        اكتب بياناتك أسفل الصفحة الأولى <b>فقط</b> — ولا تترك أي فراغات مميزة قد تكشف شخصيتك على المصحح.
+      </div>
+    </div>
+
+    <div class="trust reveal">
+      <div class="tt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.5v5c0 4-2.8 7.5-7 8.5-4.2-1-7-4.5-7-8.5v-5z"/></svg> من خريطة الامتحان إلى خطة العمل</div>
+      <p>أنت الآن تعرف «خريطة اللجنة والمصحح». في ما يلي: <b>القسم الثاني</b> يفكك كل فرع إلى خطوات وفخاخ ومعايير تصحيح، و<b>القسم الثالث</b> يوزع 27 يومًا متبقية على جدول يومي قابل للتأشير، و<b>القسم الرابع</b> يُدير لحظاتك داخل اللجنة بالدقيقة.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== القسم الثاني ==================== -->
+<section class="block" id="s2" style="--sec:#9C6F44">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-tag">القسم الثاني</span><span class="sec-no">02</span></div>
+    <h2 class="sec-title reveal">دليل التعامل الذكي مع نوعية الأسئلة في كل فرع</h2>
+    <p class="sec-q reveal">كيف تحصد الدرجة النهائية؟</p>
+    <div class="sec-rule reveal"></div>
+
+    <div class="tabs reveal" role="tablist">
+      <button class="tab active" role="tab" aria-selected="true" data-tab="t-tabir">أولًا: التعبير <span class="deg">7 درجات</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="t-qira">ثانيًا: القراءة <span class="deg">11 درجة</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="t-nusus">ثالثًا: النصوص <span class="deg">10 درجات</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="t-nahw">رابعًا: النحو <span class="deg">8 درجات</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="t-khat">خامسًا: الخط <span class="deg">درجتان</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="t-imla">سادسًا: الإملاء <span class="deg">درجتان</span></button>
+    </div>
+
+    <!-- تبويب التعبير -->
+    <div class="tab-panel active" id="t-tabir" role="tabpanel">
+      <div class="play" style="--sec:#9C6F44">
+        <div class="play-head"><span class="name">أولًا: التعبير — الوظيفي والإبداعي</span><span class="spacer"></span><span class="pill">7 درجات</span><span class="pill">س 1 – 2</span></div>
+        <div class="play-body">
+          <div class="steps-col">
+            <div class="zone-t"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg> ما المطلوب بالضبط؟</div>
+            <ul class="pts">
+              <li><b>الوظيفي (إجباري — 3 درجات):</b> كتابة «تقرير صحفي» أو «رسالة قصيرة» في حدود 3–5 أسطر.</li>
+              <li><b>الإبداعي (اختياري — 4 درجات):</b> اختيار موضوع واحد من موضوعين لكتابة «نص إقناعي» من 3 فقرات في حدود 10–15 سطرًا أو 170–200 كلمة (وقد ترد الصيغة 15–20 سطرًا في بعض النماذج الاسترشادية).</li>
+            </ul>
+            <div class="zone-t"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg> خطوات الإجابة النموذجية</div>
+            <ol class="steps">
+              <li><b>التقرير الصحفي (4 عناصر)</b>1) عنوان جذاب، 2) مقدمة تجيب عن (ماذا؟ متى؟ أين؟)، 3) جسم التقرير (تفاصيل وأسباب ونتائج)، 4) خاتمة وتوصيات عملية.</li>
+              <li><b>الرسالة القصيرة</b>المرسل إليه + تحية موجزة + غرض الرسالة المباشر + خاتمة وتوقيع رمزي (بدون اسمك الحقيقي).</li>
+              <li><b>النص الإقناعي (3 فقرات)</b>1) مقدمة تعرض الفكرة الرئيسة وتجذب القارئ، 2) عرض الحجج والأدلة المنطقية والنقلية مع أساليب إقناع (استفهام، توكيد، مقابلة)، 3) خاتمة تلخص الرأي وتدعو للعمل.</li>
+            </ol>
+            <div class="crit">
+              <div class="zone-t"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.5v5c0 4-2.8 7.5-7 8.5-4.2-1-7-4.5-7-8.5v-5z"/></svg> معايير التصحيح</div>
+              <ul>
+                <li>اكتمال عناصر الفن الكتابي المطلوب (التقرير/الرسالة/الإقناع).</li>
+                <li>وضوح الفكرة وترابط الفقرات وقوة الحجج والأدلة.</li>
+                <li>سلامة اللغة نحويًا وإملائيًا وتوظيف علامات الترقيم بدقة.</li>
+                <li>الالتزام بالحد المقرر للأسطر أو الكلمات وحسن التنظيم.</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="trap">
+              <div class="th"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.2v.1"/></svg> انتبه للفخ!</div>
+              <ul>
+                <li>تجاوز عدد الأسطر المطلوب أو التقصير الشديد عنه.</li>
+                <li>كتابة النص الإقناعي ككتلة واحدة دون تقسيمه إلى 3 فقرات وترك مسافة بادئة.</li>
+                <li>إهمال علامات الترقيم (الفاصلة، الفاصلة المنقوطة قبل التعليل، النقطة، علامة الاستفهام والتعجب).</li>
+                <li>كتابة اسم الطالب الحقيقي في التقرير أو الرسالة.</li>
+              </ul>
+            </div>
+            <div class="note" style="margin-top:16px">
+              <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 00-3.5 10.9c.5.4.8 1 .8 1.6V17h5.4v-1.5c0-.6.3-1.2.8-1.6A6 6 0 0012 3z"/><path d="M10 20.5h4"/></svg> تلميح التنفيذ</div>
+              في الإبداعي: خصص <b>5 دقائق</b> لتخطيط الفقرات الثلاث في مسودة ص10 قبل الكتابة — التخطيط يمنع التكرار ويوفّر وقت المراجعة.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- تبويب القراءة -->
+    <div class="tab-panel" id="t-qira" role="tabpanel">
+      <div class="play" style="--sec:#9C6F44">
+        <div class="play-head"><span class="name">ثانيًا: القراءة — نصان (كل نص نحو 5 أسطر)</span><span class="spacer"></span><span class="pill">11 درجة</span><span class="pill">س 3 – 10</span></div>
+        <div class="play-body">
+          <div class="steps-col">
+            <ul class="pts">
+              <li><b>نصان قرائيان</b> (الأول 6 درجات، والثاني 5 درجات)، تتنوع أسئلتهما بين اختيار من متعدد ومقالي.</li>
+              <li><b>تغطي الأسئلة:</b> معاني المفردات من السياق، الفكرة الرئيسة والفرعية، علاقات الجمل، الحقيقة والرأي، الفكرة المباشرة والضمنية، وأسئلة المستويات العليا.</li>
+            </ul>
+            <div class="zone-t"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg> خطوات الإجابة النموذجية</div>
+            <ol class="steps">
+              <li><b>المعنى من السياق</b>استبدل الكلمة بكل اختيار داخل الجملة واختر ما يستقيم به المعنى دون خلل.</li>
+              <li><b>الحقيقة مقابل الرأي</b>«الحقيقة» معلومة قابلة للإثبات بالأرقام أو الواقع؛ و«الرأي» حكم شخصي يقبل الاتفاق أو الاختلاف.</li>
+              <li><b>الفكرة المباشرة والضمنية</b>المباشرة مصرح بها لفظًا؛ والضمنية تُستنتج من تلميحات الكاتب ومغزاه.</li>
+              <li><b>المستويات العليا</b>في (الأثر البعيد للكلمة / التدليل على حكم الكاتب / الموازنة بين رأيين) اذكر الموقف + الدليل من الفقرة + الأثر الواقعي.</li>
+            </ol>
+            <div class="crit">
+              <div class="zone-t"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.5v5c0 4-2.8 7.5-7 8.5-4.2-1-7-4.5-7-8.5v-5z"/></svg> معايير التصحيح</div>
+              <ul>
+                <li>الدقة في اختيار الدلالة السياقية والعلاقة المنطقية الصحيحة.</li>
+                <li>في الأسئلة المقالية: احتواء الإجابة على الفكرة الجوهرية + الدليل النصي عند طلبه، مع قبول الصياغة الصحيحة بأسلوب الطالب.</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="trap">
+              <div class="th"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.2v.1"/></svg> انتبه للفخ!</div>
+              <ul>
+                <li>اختيار المعنى المعجمي المشهور للكلمة رغم مخالفته لسياق الجملة.</li>
+                <li>الخلط بين «التعليل» (السبب) و«النتيجة» (الأثر المترتب على ما قبله).</li>
+                <li>الإجابة عن سؤال «دلّل من الفقرة» بكلام إنشائي عام دون الاستشهاد بعبارة من النص.</li>
+              </ul>
+            </div>
+            <div class="note cool" style="margin-top:16px">
+              <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16"/></svg> مرجع أساسي</div>
+              راجع <b>جدول علاقات الجمل الأشهر</b> في «المراجع السريعة» أسفل التبويبات — علامات كل علاقة ومثالها.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- تبويب النصوص -->
+    <div class="tab-panel" id="t-nusus" role="tabpanel">
+      <div class="play" style="--sec:#9C6F44">
+        <div class="play-head"><span class="name">ثالثًا: النصوص — نثر إجباري + شعر إجباري</span><span class="spacer"></span><span class="pill">10 درجات</span><span class="pill">س 11 – 18</span></div>
+        <div class="play-body">
+          <div class="steps-col">
+            <ul class="pts">
+              <li><b>النثر الإجباري (3 أسطر — 5 درجات):</b> يُنتقى لقياس الظواهر الأسلوبية والبلاغية، وقد يرد من النصوص القرائية ذات الطابع الأدبي مثل «الصداقة» (د. شوقي ضيف) و«خير جليس» (د. أحمد زكي) أو نصوص مشابهة.</li>
+              <li><b>الشعر الإجباري (3 أبيات — 5 درجات):</b> على غرار نصوص المنهج: «تحية للشباب» (شوقي)، «تاج الفضائل» (الإمام علي)، «اصنع بيدك مجدك» (الرصافي).</li>
+            </ul>
+            <div class="zone-t"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg> خطوات الإجابة النموذجية</div>
+            <ol class="steps">
+              <li><b>العاطفة وأثرها في الألفاظ</b>حدد الشعور بدقة (إعجاب، فخر، تحفيز) ثم استخرج 2–3 ألفاظ موحية من الأبيات واربطها بالشعور.</li>
+              <li><b>سر الجمال في الصور</b>التشخيص (جعل غير العاقل إنسانًا)، التجسيم (جعل المعنوي ماديًا)، التوضيح (معنوي بمعنوي أو مادي بمادي).</li>
+              <li><b>الأساليب الإنشائية والقصر</b>حدد نوع الأسلوب (أمر/نهي/استفهام/نداء) وغرضه البلاغي (النصح، الحث، التعظيم). وتعرف على القصر (النفي والاستثناء مثل «فما بلغ المقاصد غير ساعٍ»، إنما، التقديم والتأخير).</li>
+              <li><b>الموازنة والقيم</b>قارن بين فكرتي النصين/البيتين مع التفضيل المعلّل، واربط القيمة بتطبيق عملي في حياتك اليومية.</li>
+            </ol>
+            <div class="crit">
+              <div class="zone-t"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.5v5c0 4-2.8 7.5-7 8.5-4.2-1-7-4.5-7-8.5v-5z"/></svg> معايير التصحيح</div>
+              <ul>
+                <li>ذكر طرفي الصورة البيانية وأثرها في المعنى.</li>
+                <li>التدليل بألفاظ من النص عند الحديث عن العاطفة أو الفكرة.</li>
+                <li>في أسئلة القيم والتطبيق الحياتي: وضوح القيمة المستخلصة + مثال سلوكي واقعي مرتبط بها.</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="trap">
+              <div class="th"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.2v.1"/></svg> انتبه للفخ!</div>
+              <ul>
+                <li>الاكتفاء بقول «تصوير جميل» دون تحديد المشبه والمشبه به وسر الجمال.</li>
+                <li>ذكر رقم البيت أو شرحه دون كتابة البيت الدال على المعنى عند طلب تحديده.</li>
+                <li>الخلط بين أسلوب التوكيد (إنّ، قد، المفعول المطلق) وأسلوب القصر (ما... إلا / غير، إنما، تقديم ما حقه التأخير).</li>
+              </ul>
+            </div>
+            <div class="note" style="margin-top:16px">
+              <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg> نصوص المنهج المطلوب حفظها مراجعتها</div>
+              نثر: «الصداقة» — «خير جليس». شعر: «تحية للشباب» — «تاج الفضائل» — «اصنع بيدك مجدك».
+            </div>
+            <div class="grid-2 tight" style="margin-top:16px">
+              <div class="note cool">
+                <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 00-3.5 10.9c.5.4.8 1 .8 1.6V17h5.4v-1.5c0-.6.3-1.2.8-1.6A6 6 0 0012 3z"/><path d="M10 20.5h4"/></svg> صيغة الإجابة الجاهزة</div>
+                سؤال سر الجمال: <b>نوع الصورة + طرفاها + سر الجمال في علاقتهما</b> — ثلاثة أركان لا تُقرأ الصورة إلا بها.
+              </div>
+              <div class="note cool">
+                <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> توزيع الوقت المقترح</div>
+                النصوص 25 دقيقة: <b>12</b> دقيقة للنثر و<b>13</b> دقيقة للشعر — راجع خط زمني اللجنة في القسم الرابع.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- تبويب النحو -->
+    <div class="tab-panel" id="t-nahw" role="tabpanel">
+      <div class="play" style="--sec:#9C6F44">
+        <div class="play-head"><span class="name">رابعًا: النحو — قطعة أدبية من 3 إلى 5 أسطر</span><span class="spacer"></span><span class="pill">8 درجات</span><span class="pill">س 19 – 24</span></div>
+        <div style="padding:20px 24px">
+          <p style="margin:0 0 14px; line-height:1.75">يرتكز منهج النحو للفصل الدراسي الأول على <b>المشتقات الستة مع الثوابت الإعرابية التراكمية</b>. اقرأ القطعة كاملة لفهم المعنى أولاً، ثم أعد كل كلمة جمع أو مؤنثة إلى مفردها المذكر قبل الحكم على نوع المشتق (مثل: مَعاول ← مِعْوَل : اسم آلة على وزن مِفْعَل).</p>
+          <div class="note">
+            <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.2v.1"/></svg> قاعدة العملية قبل الحكم</div>
+            أي كلمة مفردة جمعًا أو مؤنثة؟ <b>أعِدها إلى مفردها المذكر أولًا</b> (مَعاول ← مِعْوَل) ثم احكم على وزنها — هذا وحده يشلّ نصف فخاخ النحو.
+          </div>
+          <div class="note cool" style="margin-top:14px">
+            <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16"/></svg> مرجعان أساسيان</div>
+            راجع في «المراجع السريعة» أسفل التبويبات: <b>خريطة المشتقات الستة المقررة</b> و<b>جدول أخطر فخاخ النحو</b> في امتحانات المحافظات والنماذج الاسترشادية.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- تبويب الخط -->
+    <div class="tab-panel" id="t-khat" role="tabpanel">
+      <div class="play" style="--sec:#9C6F44">
+        <div class="play-head"><span class="name">خامسًا: الخط العربي — النسخ والرقعة</span><span class="spacer"></span><span class="pill">درجتان</span><span class="pill">س 25 – 26</span></div>
+        <div style="padding:20px 24px">
+          <p style="margin:0; line-height:1.75">جملة واحدة تُكتب بخط النسخ مرة (درجة) وبخط الرقعة مرة أخرى (درجة) — تكوّن المقارنة بين الخطين <b>النصف الأكبر من الدرجة</b>.</p>
+        </div>
+      </div>
+
+      <div class="tbl-wrap" style="margin-top:18px">
+        <table class="t">
+          <thead><tr><th>وجه المقارنة</th><th>خط النسخ (درجة واحدة)</th><th>خط الرقعة (درجة واحدة)</th></tr></thead>
+          <tbody>
+            <tr><td class="num-cell">نقاط الحروف</td>
+              <td>تُكتب منفصلة وواضحة (نقطتان متجاورتان أو ثلاث نقاط مثلثة).</td>
+              <td>النقطتان تندمجان في شرطة قصيرة (ـ)، والثلاث نقاط تصبح كرقم (٨) صغير.</td></tr>
+            <tr><td class="num-cell">السنون (س، ش)</td>
+              <td>تُكتب بأسنان واضحة ومحددة (س / ش).</td>
+              <td>تُكتب غالبًا دون أسنان (خطًا ممدودًا مستقيمًا مائلًا قليلًا).</td></tr>
+            <tr><td class="num-cell">الحروف المطموسة</td>
+              <td>تُكتب مفتوحة ومفرغة غالبًا (ع، غ، ف، ق، و، م).</td>
+              <td>تُطمس رؤوس (و، ف، ق، م) وتُطمس (ع، غ) وسط الكلمة وآخرها.</td></tr>
+            <tr><td class="num-cell">النزول عن السطر</td>
+              <td>تنزل عنه حروف كثيرة (ر، ز، و، ن، ل، ي، ج، ح، خ، ع، غ، م، ق، ص، ض).</td>
+              <td>تستقر معظم الحروف فوق السطر؛ ولا ينزل عنه إلا (ج، ح، خ، ع، غ، م، الهاء الوسطى) المجموعة في «جُمِعَ».</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-2" style="margin-top:18px">
+        <div class="crit">
+          <div class="zone-t"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.5v5c0 4-2.8 7.5-7 8.5-4.2-1-7-4.5-7-8.5v-5z"/><path d="M9 12l2 2 4-4"/></svg> معايير التصحيح الرسمية للخط</div>
+          <ul>
+            <li>دقة شكل الحروف وفق نوع الخط.</li>
+            <li>تناسب أحجام الحروف.</li>
+            <li>الانتظام على السطر.</li>
+            <li>تناسق المسافات بين الكلمات.</li>
+            <li>الوضوح والنظافة.</li>
+          </ul>
+        </div>
+        <div class="trap">
+          <div class="th"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.2v.1"/></svg> انتبه للفخ!</div>
+          <ul>
+            <li>نسخ الجملة <b>بنفس الخط مرتين</b> يُفقدك درجة الرقعة فورًا.</li>
+            <li>الكتابة بخط واحد فقط في السطر دون التمييز بين حروف النزول في النسخ.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="note" style="margin-top:16px">
+        <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> ميزانية الوقت داخل اللجنة</div>
+        الخط العربي له <b>7 دقائق فقط</b> (10:53 – 11:00 ص): 3 دقائق للنسخ بتأنٍ، و4 دقائق للرقعة بتطبيق قواعد النقاط والسنون والطمس والسطر.
+      </div>
+    </div>
+
+    <!-- تبويب الإملاء -->
+    <div class="tab-panel" id="t-imla" role="tabpanel">
+      <div class="play" style="--sec:#9C6F44">
+        <div class="play-head"><span class="name">سادسًا: الإملاء — يُملَى في آخر 20 دقيقة من اللجنة</span><span class="spacer"></span><span class="pill">درجتان</span><span class="pill">س 27</span></div>
+        <div style="padding:15px 24px; display:flex; gap:12px; align-items:center; background:var(--clay-soft); flex-wrap:wrap;">
+          <span class="pill" style="background:var(--clay);color:#fff;border:none;font-family:Cairo;font-weight:700;font-size:13.5px;border-radius:20px;padding:5px 15px;">11:10 – 11:30 ص</span>
+          <span style="font-size:14.5px; color:var(--clay-deep);"><b>فقرة إملائية تُملَى على القواعد الأربع</b> — القراءة الإنصاتية أولاً ثم الكتابة ثم المراجعة.</span>
+        </div>
+      </div>
+
+      <div class="tbl-wrap" style="margin-top:18px">
+        <table class="t">
+          <thead><tr><th>القاعدة المستهدفة</th><th>الملخص البصري السريع للقاعدة</th><th>أمثلة وفخاخ امتحانية</th></tr></thead>
+          <tbody>
+            <tr><td class="num-cell">1. الألف اللينة (أسماء، أفعال، حروف)</td>
+              <td>الثلاثي: أصلها واو تُكتب (ا): عصا، دعا | أصلها ياء تُكتب (ى): فتى، سعى. غير الثلاثي: تُكتب (ى) دائمًا (مستشفى، أعطى) إلا إذا سُبقت بياء فتُكتب (ا): دنيا، هدايا، يحيا. الحروف: كلها (ا) ما عدا: إلى، على، حتى، بلى.</td>
+              <td>العلم <b>يحيى</b> (ى) للتفريق عن الفعل <b>يحيا</b> (ا). الأعجمية: موسى، عيسى، كسرى.</td></tr>
+            <tr><td class="num-cell">2. همزة القطع وألف الوصل</td>
+              <td>الأسماء: كلها قطع ما عدا التسعة (اسم، ابن، ابنة، اثنان، اثنتان، امرؤ، امرأة، ايم الله، ايمن الله). الحروف: كلها قطع ما عدا «ال» التعريف. الأفعال: الرباعي وماضي الثلاثي المهموز والمضارع = قطع | أمر الثلاثي والخماسي والسداسي ومصادرها = وصل.</td>
+              <td>إتقان / أكرم (رباعي: قطع) | استخراج / انطلق (سداسي وخماسي: وصل).</td></tr>
+            <tr><td class="num-cell">3. الهمزة المتوسطة (سلم قوة الحركات)</td>
+              <td>قارن حركة الهمزة وحركة ما قبلها واكتبها على ما يناسب الأقوى: الكسرة (ئ) &gt; الضمة (ؤ) &gt; الفتحة (أ) &gt; السكون. حالات خاصة: مفتوحة بعد ألف مد أو واو ساكنة = على السطر (قراءة، مروءة)؛ بعد ياء ساكنة = على نبرة (بيئة، هيئة).</td>
+              <td>سُ ئِ ل، بِ ئْ ر، تفا ؤُ ل، مسْ أَ لة، قرا ءَ ة، بي ئَ ة، مس ئُ ولية.</td></tr>
+            <tr><td class="num-cell">4. الهمزة المتطرفة (التنوين والتثنية)</td>
+              <td>تُكتب حسب حركة الحرف السابق لها فقط: فتح (أ: مبدأ)، ضم (ؤ: تباطؤ)، كسر (ئ: شاطئ)، سكون أو مد (ء: جزء، سماء). مع تنوين الفتح: بعد ألف مد لا نضيف ألفًا (سماءً)؛ بعد ساكن لا يتصل نضيف ألفًا (جزءًا)؛ بعد ساكن يتصل تُرسم على نبرة (عبئًا، كفئًا).</td>
+              <td>صوّب: التباطأ ← <b>التباطؤ</b> | مبدء ← <b>مبدأ</b> | تثنية مبدأ: <b>مبدآن</b>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="trap" style="margin-top:18px">
+        <div class="th"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.2v.1"/></svg> انتبه للفخ!</div>
+        <ul>
+          <li>الخلط بين ألف اللينة في الفعل «يحيى» والفعل «يحيا» — الفرق في المعنى قبل الشكل.</li>
+          <li>كتابة الهمزة المتوسطة بحركة الفتحة رغم سبقها كسرة أو ضمة (سلم قوة الحركات).</li>
+          <li>إضافة ألف بعد تنوين فتح متبوع بألف مد (سماءاً✗) أو حذف ألف (جزءاً✗).</li>
+        </ul>
+      </div>
+
+      <div class="note" style="margin-top:16px">
+        <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 00-3.5 10.9c.5.4.8 1 .8 1.6V17h5.4v-1.5c0-.6.3-1.2.8-1.6A6 6 0 0012 3z"/><path d="M10 20.5h4"/></svg> روتين الإملاء الرسمية (20 دقيقة)</div>
+        <b>القراءة الأولى:</b> الإنصات الكامل لفهم المعنى دون كتابة. <b>الثانية:</b> الكتابة الدقيقة. <b>الثالثة:</b> مراجعة الهمزات والألف اللينة وعلامات الترقيم.
+      </div>
+    </div>
+
+    <!-- المراجع السريعة: الأكورديونات -->
+    <h3 class="blk reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 10v10"/></svg></span> المراجع السريعة — الجداول الأساسية</h3>
+
+    <details class="acc reveal">
+      <summary>جدول علاقات الجمل الأشهر في أسئلة القراءة والنصوص
+        <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+      <div class="acc-body">
+        <div class="tbl-wrap">
+          <table class="t tbl-mini">
+            <thead><tr><th>العلاقة</th><th>كيف تتعرف عليها؟ (علامتها)</th><th>مثال توضيحي</th></tr></thead>
+            <tbody>
+              <tr><td class="num-cell">التعليل</td>
+                <td>تجيب عن سؤال «لماذا؟» وتسبقها غالبًا (لأن، كي، حتى، لام التعليل، مفعول لأجله).</td>
+                <td><b>نطبّق</b> الري الحديث حفاظًا على كل قطرة ماء.</td></tr>
+              <tr><td class="num-cell">النتيجة</td>
+                <td>أثر مترتب على سبب سابق، وتكثر في جواب الشرط وجواب الطلب.</td>
+                <td>من يتقن عمله <b>يبلغْ</b> غايته <b>ويسعدْ</b> في حياته.</td></tr>
+              <tr><td class="num-cell">التوضيح</td>
+                <td>تفسّر كلمة غامضة أو جملة قبلها (غالبًا بعد: أي، حيث، بمعنى، أو تعريف).</td>
+                <td>استصلاح الصحراء، <b>حيث</b> يستهدف المشروع ملايين الأفدنة.</td></tr>
+              <tr><td class="num-cell">تفصيل بعد إجمال</td>
+                <td>ذكر الشيء مجملًا ثم تفكيك أجزائه أو أنواعه بعده (والعكس: إجمال بعد تفصيل).</td>
+                <td>الوقت كنز؛ <b>تنظيمه نجاح، وإهداره ندم</b>.</td></tr>
+              <tr><td class="num-cell">التتابع الزمني</td>
+                <td>أحداث مرتبة زمنيًا متعاقبة باستخدام (ثم، وبعد ذلك، تلاها).</td>
+                <td>خطّط الشاب لمشروعه، <b>ثم</b> نفّذه، <b>وبعدها</b> جني ثماره.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details class="acc reveal">
+      <summary>خريطة الإنقاذ المركزة للمشتقات الستة المقررة
+        <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+      <div class="acc-body">
+        <div class="tbl-wrap">
+          <table class="t tbl-mini">
+            <thead><tr><th>المشتق</th><th>الصياغة من الثلاثي</th><th>الصياغة من غير الثلاثي</th><th>أمثلة امتحانية سريعة</th></tr></thead>
+            <tbody>
+              <tr><td class="num-cell">1. اسم الفاعل</td>
+                <td>على وزن فَاعِل (والمعتل الأجوف تُقلب ألفه همزة: قائل).</td>
+                <td>مضارعه + قلب حرف المضارعة ميمًا مضمومة وكسر ما قبل الآخر.</td>
+                <td>عَامِل، سَاعٍ، مُتْقِن، مُثَابِر، مُضَحٍّ.</td></tr>
+              <tr><td class="num-cell">2. اسم المفعول</td>
+                <td>من المبني للمجهول على وزن مَفْعُول (أجوف: مَصون/مَبيع؛ ناقص: مَدعوّ/مَقضيّ).</td>
+                <td>مضارعه + ميم مضمومة وفتح ما قبل الآخر.</td>
+                <td>مَكْتُوب، مَبِيع، مَدْعُوّ، مُنَظَّم، مُسْتَفَاد.</td></tr>
+              <tr><td class="num-cell">3. صيغ المبالغة</td>
+                <td>5 أوزان قياسية: فَعَّال، مِفْعَال، فَعُول، فَعِيل، فَعِل (ونادرًا من الرباعي: مِعوان، بَشير).</td>
+                <td>— (الغالب من الثلاثي المتعدي).</td>
+                <td>سَبَّاق، مِقْدَام، صَبُور، بَصِير، حَذِر.</td></tr>
+              <tr><td class="num-cell">4. اسم المكان</td>
+                <td>مَفْعَل (مفتوح/مضموم العين أو معتل الآخر)</td>
+                <td>مَفْعِل (مكسور العين أو مثال واوي). على وزن اسم المفعول (ميم مضمومة وفتح ما قبل الآخر) ويُعرف بالسياق.</td>
+                <td>مَعْمَل، مَوْعِد، مَدْرَسَة، مَسْجِد، مُسْتَخْرَج.</td></tr>
+              <tr><td class="num-cell">5. اسم الزمان</td>
+                <td>نفس أوزان اسم المكان (مَفْعَل / مَفْعِل) مع دلالة السياق على الزمن.</td>
+                <td>نفس وزن اسم المفعول (ميم مضمومة وفتح ما قبل الآخر) بدلالة زمنية.</td>
+                <td>مَطْلَع الفجر، مَوْسِم، مُلْتَقَى، مُقْبَل النهار.</td></tr>
+              <tr><td class="num-cell">6. اسم الآلة</td>
+                <td>مشتق قياسي: قديمة (مِفْعَال، مِفْعَل، مِفْعَلَة) + حديثة (فَعَّالَة، فَاعُول، فَاعِلَة، فِعَالَة).</td>
+                <td>جامد سماعي: ليس له فعل أو وزن قياسي.</td>
+                <td>مِنْظَار، مِبْرَد، مِطْرَقَة، غَسَّالَة، حَاسُوب | سَيْف، قَلَم، سِكِّين.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note" style="margin-top:14px">
+          <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.2v.1"/></svg> قاعدة العملية قبل الحكم</div>
+          أي كلمة مفردة جمعًا أو مؤنثة؟ <b>أعِدها إلى مفردها المذكر أولًا</b> (مَعاول ← مِعْوَل) ثم احكم على وزنها — هذا وحده يشلّ نصف فخاخ النحو.
+        </div>
+      </div>
+    </details>
+
+    <details class="acc reveal">
+      <summary>جدول أخطر فخاخ النحو في امتحانات المحافظات والنماذج الاسترشادية
+        <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+      <div class="acc-body">
+        <div class="tbl-wrap">
+          <table class="t tbl-mini">
+            <thead><tr><th>الفخ الامتحاني</th><th>القاعدة الحاسمة وكيف تتفاداه؟</th><th>مثال تطبيقي مضبوط</th></tr></thead>
+            <tbody>
+              <tr><td class="num-cell">1. تشابه المشتقات من غير الثلاثي</td>
+                <td>كلمات مثل (مجتمع، ملتقى، مختار، مستودع، مستخرج) يتحدد نوعها <b>بالسياق فقط</b>: مَن فعل = اسم فاعل، ما وقع عليه الفعل = اسم مفعول، مكان = اسم مكان، زمن = اسم زمان.</td>
+                <td>الصحراء <b>مُسْتَخْرَج</b> البترول (مكان) | البترول <b>مُسْتَخْرَج</b> (مفعول) | الصيف <b>مُسْتَخْرَج</b> العنب (زمان).</td></tr>
+              <tr><td class="num-cell">2. حذف ياء اسم الفاعل الناقص</td>
+                <td>تُحذف ياء اسم الفاعل المعتل الآخر (المنقوص) إذا كان نكرة غير مضافة في حالتي الرفع والجر ويُعوض عنها بكسرتين، وتثبت في النصب أو التعريف بـ«ال» أو الإضافة.</td>
+                <td>أنت <b>ساعٍ</b> للخير، مررت بـ <b>راضٍ</b>، إنّه <b>مُضَحٍّ</b> | رأيتُ <b>ساعيًا</b>، جاء <b>الساعي</b>.</td></tr>
+              <tr><td class="num-cell">3. اسم المفعول الأجوف والناقص وفعله</td>
+                <td>تُحذف واو «مفعول» من الأجوف (صان ← مَصون، باع ← مَبيع) وتُدغم في الناقص (دعا ← مَدعوّ، قضى ← مَقضيّ). وعند طلب فعله يجب كتابته <b>مبنيًا للمجهول ومضبوطًا بالشكل</b>.</td>
+                <td>مَصون ← <b>صِينَ</b> | مَبيع ← <b>بِيعَ</b> | مَدعوّ ← <b>دُعِيَ</b> | مُسْتَخْدَم ← <b>أُسْتُخْدِمَ</b>.</td></tr>
+              <tr><td class="num-cell">4. التحويل بين المشتقات</td>
+                <td>عند تحويل اسم الفاعل إلى اسم مفعول أو صيغة مبالغة (أو العكس)، احذف الفاعل عند التحويل لاسم المفعول أو أعد ضبط الجملة لتستقيم دلاليًا ونحويًا.</td>
+                <td>الجار <b>مُغاثٌ</b> (مفعول) ← الصديق <b>مُغيثٌ</b> جاره (فاعل). القائد يُبصر ← القائد <b>بَصيرٌ</b>.</td></tr>
+              <tr><td class="num-cell">5. اسم الآلة المشتق والجامد + اللبس بصيغة المبالغة</td>
+                <td>فرّق بين المشتق القياسي (مِقص، مِبرد، مِسطرة، ساقية، غسالة) والجامد السماعي (سيف، قلم، سكين، درع، رمح). وانتبه للسياق في وزن «مفعال»: هل يدل على أداة أم كثرة صفة؟</td>
+                <td>المؤمن <b>مِفتاح</b> للخير (صيغة مبالغة) | فتحتُ الباب بـ <b>المِفتاح</b> (اسم آلة).</td></tr>
+              <tr><td class="num-cell">6. الثوابت الإعرابية التراكمية</td>
+                <td>تُعرب المشتقات حسب موقعها في الجملة؛ راجع دائمًا: نائب الفاعل بعد المبني للمجهول، خبر النواسخ (إنّ وأخواتها، كان وأخواتها)، التمييز بعد أفعل التفضيل والأعداد، الحال، النعت، والمضاف إليه.</td>
+                <td>«تُعَدُّ المشروعاتُ (<b>نائب فاعل مرفوع</b>) طريقًا... لتكون مصرُ <b>وطنًا</b> (<b>خبر تكون منصوب</b>)».</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="trap" style="margin-top:14px">
+          <div class="th"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.2v.1"/></svg> ★ تنبّه لأسماء المكان الشاذة والمقترنة بالتاء المربوطة</div>
+          <ul>
+            <li>تأتي كلمات (مَسْجِد، مَشْرِق، مَغْرِب، مَنْبِت) <b>مكسورة العين (مَفْعِل) سماعًا</b> رغم أن مضارعها مضموم العين.</li>
+            <li>كما تلحق تاء التأنيث بعض أسماء المكان فتبقى اسم مكان صحيحًا مثل: مَدْرَسَة، مَكْتَبَة، مَزْرَعَة، مَطْبَعَة.</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ==================== القسم الثالث ==================== -->
+<section class="block" id="s3" style="--sec:#4E7B6A">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-tag">القسم الثالث</span><span class="sec-no">03</span>
+      <span style="margin-right:auto"><button id="resetTasks" type="button">تصفير علامات الإنجاز</button></span>
+    </div>
+    <h2 class="sec-title reveal">خطة الإنقاذ الشاملة — 4 أسابيع (27 يومًا)</h2>
+    <p class="sec-q reveal">حتى لجنة السبت 16 يناير 2027م</p>
+    <p class="sec-lede reveal">صُممت هذه الخطة بمعدل <b>60 إلى 90 دقيقة يوميًا فقط</b> للغة العربية (من الأحد 20 ديسمبر 2026م حتى الجمعة 15 يناير 2027م) دون ضغط أو إرهاق. ضع علامة صح داخل المربع أمام كل يوم بعد إنجازه لتشعر بتقدمك الفعلي.</p>
+    <div class="sec-rule reveal"></div>
+
+    <!-- الأسبوع الأول -->
+    <div class="week reveal" data-week="w1">
+      <div class="week-h"><span class="wk">الأسبوع الأول</span><span class="range">الأحد 20 ديسمبر — السبت 26 ديسمبر</span><span class="spacer"></span><span class="pill">7 أيام</span></div>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w1-1"><span class="box"></span><span class="day">الأحد 20 ديسمبر</span><span class="txt">مراجعة سريعة للثوابت الإعرابية التراكمية + قراءة نص الاستماع «آداب التعامل مع الوالدين» واستخلاص القيم.</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w1-2"><span class="box"></span><span class="day">الاثنين 21 ديسمبر</span><span class="txt">درس القراءة «أغلى من الذهب» (المعاني والعلاقات) + شرح وحل تدريبات اسم الفاعل (الثلاثي وغير الثلاثي + حذف الياء).</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w1-3"><span class="box"></span><span class="day">الثلاثاء 22 ديسمبر</span><span class="txt">درس القراءة الأدبي «الصداقة» (د. شوقي ضيف — مظاهر الجمال) + إملاء الألف اللينة في الأسماء والأفعال والحروف.</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w1-4"><span class="box"></span><span class="day">الأربعاء 23 ديسمبر</span><span class="txt">شرح وحل تدريبات اسم المفعول (الصحيح والأجوف والناقص وصياغة فعله المبني للمجهول مضبوطًا بالشكل).</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w1-5"><span class="box"></span><span class="day">الخميس 24 ديسمبر</span><span class="txt">النص الشعري «تحية للشباب» (أحمد شوقي): العاطفة، الصور البيانية، والأساليب الإنشائية والقصر.</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w1-6"><span class="box"></span><span class="day">الجمعة 25 ديسمبر</span><span class="txt">ورشة التعبير الإبداعي: كتابة نص إقناعي كامل (3 فقرات) مع مراجعة علامات الترقيم وتصحيح الأخطاء.</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w1-7"><span class="box"></span><span class="day">السبت 26 ديسمبر</span><span class="txt">اختبار شامل على الوحدة الأولى (من كتاب الأداءات والتقييمات) + رصد الأخطاء في «دفتر الأخطاء».</span></label>
+      <div class="week-f">
+        <div class="week-prog"><div class="track"><div class="week-fill"></div></div><span class="week-count">أُنجز 0 من 7 أيام</span></div>
+        <div class="pnote"><b>لفتة لولي الأمر:</b> شجّعه بعد اختبار الوحدة الأولى دون التركيز على الدرجة بقدر تصحيح الأخطاء.</div>
+      </div>
+    </div>
+
+    <div class="grid-2 tight" style="margin-bottom:26px">
+      <div class="note cool reveal">
+        <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg> دفتر الأخطاء — من اليوم الأول</div>
+        افتح «دفتر الأخطاء» يوم الأحد 20 ديسمبر وسجّل فيه كل خطأ من التدريبات والاختبارات — رفيقك حتى ليلة الامتحان.
+      </div>
+      <div class="note cool reveal d1">
+        <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 00-3.5 10.9c.5.4.8 1 .8 1.6V17h5.4v-1.5c0-.6.3-1.2.8-1.6A6 6 0 0012 3z"/><path d="M10 20.5h4"/></svg> كيف تقرأ جدول الأسبوع؟</div>
+        مهمّة واحدة يوميًا + علامة ✓ + سطر إنجاز أسبوعي — ثلاث خطوات لا أكثر؛ الالتزام أهم من الكمال.
+      </div>
+    </div>
+
+    <!-- الأسبوع الثاني -->
+    <div class="week reveal" data-week="w2">
+      <div class="week-h"><span class="wk">الأسبوع الثاني</span><span class="range">الأحد 27 ديسمبر — السبت 2 يناير</span><span class="spacer"></span><span class="pill">7 أيام</span></div>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w2-1"><span class="box"></span><span class="day">الأحد 27 ديسمبر</span><span class="txt">نص الاستماع «ثمرة القراءة» + درس القراءة «أفضل النعم» (د. زكي نجيب محمود) والتدريب على الحقيقة والرأي.</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w2-2"><span class="box"></span><span class="day">الاثنين 28 ديسمبر</span><span class="txt">شرح وتدريبات صيغ المبالغة (الأوزان الخمسة والرباعي) + التحويل بين اسم الفاعل وصيغة المبالغة.</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w2-3"><span class="box"></span><span class="day">الثلاثاء 29 ديسمبر</span><span class="txt">درس القراءة الأدبي «خير جليس» (د. أحمد زكي — الظواهر الأسلوبية) + إملاء همزة القطع وألف الوصل.</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w2-4"><span class="box"></span><span class="day">الأربعاء 30 ديسمبر</span><span class="txt">شرح وتدريبات اسم المكان واسم الزمان (مَفْعَل/مَفْعِل وغير الثلاثي + التفريق بالسياق مع اسم المفعول).</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w2-5"><span class="box"></span><span class="day">الخميس 31 ديسمبر</span><span class="txt">النص الشعري «تاج الفضائل» (الإمام علي بن أبي طالب) + إملاء الهمزة المتوسطة (سلم قوة الحركات).</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w2-6"><span class="box"></span><span class="day">الجمعة 1 يناير</span><span class="txt">تطبيقات مركزة على القراءة والنصوص المتحررة (استنتاج المعاني، العلاقات، الموازنة بين بيتين).</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w2-7"><span class="box"></span><span class="day">السبت 2 يناير</span><span class="txt">اختبار شامل على الوحدة الثانية + مراجعة سريعة للمشتقات الخمسة الأولى وتحديث دفتر الأخطاء.</span></label>
+      <div class="week-f">
+        <div class="week-prog"><div class="track"><div class="week-fill"></div></div><span class="week-count">أُنجز 0 من 7 أيام</span></div>
+        <div class="pnote"><b>لفتة لولي الأمر:</b> اسأل عن «دفتر الأخطاء» لا عن الدرجة — كل خطأ مكتوب هو خطوة للصواب.</div>
+      </div>
+    </div>
+
+    <!-- الأسبوع الثالث -->
+    <div class="week reveal" data-week="w3" style="margin-top:26px">
+      <div class="week-h"><span class="wk">الأسبوع الثالث</span><span class="range">الأحد 3 يناير — السبت 9 يناير</span><span class="spacer"></span><span class="pill">7 أيام</span></div>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w3-1"><span class="box"></span><span class="day">الأحد 3 يناير</span><span class="txt">نص الاستماع «بناء المستقبل في عصر الآلة» + درس القراءة «حرفتك بين يديك» وتطبيقات المستويات العليا.</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w3-2"><span class="box"></span><span class="day">الاثنين 4 يناير</span><span class="txt">درس القراءة «مستقبل مصر في الزراعة» + شرح وتدريبات اسم الآلة (الأوزان القديمة والحديثة والجامد السماعي).</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w3-3"><span class="box"></span><span class="day">الثلاثاء 5 يناير</span><span class="txt">النص الشعري «اصنع بيدك مجدك» (معروف الرصافي) + إملاء الهمزة المتطرفة (التنوين بالفتح والتثنية).</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w3-4"><span class="box"></span><span class="day">الأربعاء 6 يناير</span><span class="txt">مراجعة شاملة للمشتقات الستة مع حل 4 قطع نحو متنوعة (استخراج، إعراب، تحويلات، فخاخ السياق).</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w3-5"><span class="box"></span><span class="day">الخميس 7 يناير</span><span class="txt">ورشة التعبير الوظيفي: كتابة تقرير صحفي (4 عناصر) ورسالة قصيرة (3–5 أسطر) بدقة وإيجاز.</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w3-6"><span class="box"></span><span class="day">الجمعة 8 يناير</span><span class="txt">ورشة خط النسخ والرقعة (التدريب على 5 جمل بقواعد النقاط والسنون والطمس والسطر) + إملاء تدريبي.</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w3-7"><span class="box"></span><span class="day">السبت 9 يناير</span><span class="txt">اختبار شامل على الوحدة الثالثة + جرد كامل للمنهج وتحديد النقاط التي تحتاج لتثبيت أخير.</span></label>
+      <div class="week-f">
+        <div class="week-prog"><div class="track"><div class="week-fill"></div></div><span class="week-count">أُنجز 0 من 7 أيام</span></div>
+        <div class="pnote"><b>لفتة لولي الأمر:</b> منتصف الخطة هو نقطة التعب — ركّز على المديح للاستمرار أكثر من ملاحقة الكمال.</div>
+      </div>
+    </div>
+
+    <!-- الأسبوع الرابع -->
+    <div class="week reveal" data-week="w4" style="margin-top:26px">
+      <div class="week-h"><span class="wk">الأسبوع الرابع</span><span class="range">الأحد 10 يناير — الخميس 14 يناير</span><span class="spacer"></span><span class="pill">5 أيام</span></div>
+      <div class="week-head-row">المهام اليومية — محاكاة ساعتين و10 دقائق + 20 دقيقة إملاء + تصحيح فوري</div>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w4-1"><span class="box"></span><span class="day">الأحد 10 يناير</span><span class="txt">حل النموذج الاسترشادي (1) كاملًا بالمؤقت + تصحيحه وتسجيل كل خطأ في «دفتر الأخطاء المتكررة».</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w4-2"><span class="box"></span><span class="day">الاثنين 11 يناير</span><span class="txt">حل النموذج الاسترشادي (2) كاملًا بالمؤقت + مراجعة أخطاء النحو والإملاء من النموذج الأول.</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w4-3"><span class="box"></span><span class="day">الثلاثاء 12 يناير</span><span class="txt">حل النموذج الاسترشادي (3) كاملًا بالمؤقت + التدريب على تقسيم وقت القراءة والنصوص (25 د لكل فرع).</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w4-4"><span class="box"></span><span class="day">الأربعاء 13 يناير</span><span class="txt">حل نموذج استرشادي (4) أو امتحان محافظة كاملًا + مراجعة معايير التصحيح في التعبير والخط.</span></label>
+      <label class="task"><input class="task-ck" type="checkbox" data-task="w4-5"><span class="box"></span><span class="day">الخميس 14 يناير</span><span class="txt">حل نموذج استرشادي (5) كاملًا كـ«بروفة نهائية» + إغلاق دفتر الأخطاء المتكررة تمامًا.</span></label>
+      <div class="week-f">
+        <div class="week-prog"><div class="track"><div class="week-fill"></div></div><span class="week-count">أُنجز 0 من 5 أيام</span></div>
+        <div class="pnote"><b>لفتة لولي الأمر:</b> أسبوع المحاكاة — وفّر هدوء البيت وامنع أي مراجعات جماعية متأخرة.</div>
+      </div>
+    </div>
+
+    <div class="grid-2 tight" style="margin-top:22px">
+      <div class="note reveal">
+        <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg> قاعدة الأسبوع الرابع</div>
+        لا محتوى جديد في هذه الأيام — <b>محاكاة + تصحيح فقط</b>. الدرجة التي تحصل عليها في البروفة النهائية مؤشر وقتك لا حكمك.
+      </div>
+      <div class="note reveal d1">
+        <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 00-3.5 10.9c.5.4.8 1 .8 1.6V17h5.4v-1.5c0-.6.3-1.2.8-1.6A6 6 0 0012 3z"/><path d="M10 20.5h4"/></svg> دفتر الأخطاء المتكررة</div>
+        رفيقك الوحيد من اليوم الأول حتى 14 يناير: كل خطأ مكتوب فيه لا يتكرر — راجعه ليلة الامتحان بدل أي مصدر جديد.
+      </div>
+    </div>
+
+    <!-- ليلة الامتحان -->
+    <h3 class="blk reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 119 3.6 7 7 0 0020.5 14.5z"/></svg></span> لوحة إنجاز ليلة الامتحان — الجمعة 15 يناير 2027م</h3>
+
+    <div class="checklist reveal" data-week="night">
+      <div class="cl-h sage"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> النشاط المحدد لكل فترة من فترات اليوم</div>
+      <div class="cl-body">
+        <label class="task"><input class="task-ck" type="checkbox" data-task="night-1"><span class="box"></span><span class="txt"><b>صباحًا (10:00 – 12:00):</b> مراجعة خرائط المشتقات الستة وجدول أخطر فخاخ النحو فقط (دون حل قطع طويلة ترهقك).</span></label>
+        <label class="task"><input class="task-ck" type="checkbox" data-task="night-2"><span class="box"></span><span class="txt"><b>عصرًا (3:30 – 5:00):</b> مراجعة قواعد الإملاء الأربع (الألف اللينة والهمزات) + قراءة قالب التقرير الصحفي والرسالة والنص الإقناعي.</span></label>
+        <label class="task"><input class="task-ck" type="checkbox" data-task="night-3"><span class="box"></span><span class="txt"><b>مساءً (7:00 – 8:30):</b> تصفح «دفتر الأخطاء المتكررة» فقط + قراءة سريعة لقواعد خط النسخ والرقعة.</span></label>
+        <label class="task"><input class="task-ck" type="checkbox" data-task="night-4"><span class="box"></span><span class="txt"><b>من 9:00 مساءً:</b> تجهيز حقيبة الأدوات وبطاقة رقم الجلوس، ثم راحة تامة ونوم مبكر (7–8 ساعات) لضمان صفاء الذهن.</span></label>
+      </div>
+      <div class="week-f">
+        <div class="week-prog"><div class="track"><div class="week-fill"></div></div><span class="week-count">أُنجز 0 من 4 فترات</span></div>
+      </div>
+    </div>
+
+    <!-- زر الإنقاذ -->
+    <div class="rescue reveal" style="margin-top:34px">
+      <div class="rescue-h">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+        <span class="t">★ خطة طوارئ مصغرة: ماذا تفعل لو لم يبقَ أمامك سوى 7 أيام فقط؟</span>
+        <span class="s">قاعدة 20 / 80: ركّز على الدرجات الكبرى أولًا</span>
+      </div>
+      <div class="rescue-body">
+        <div class="rd full">
+          إذا ضاق الوقت، ركّز على الـ <b style="display:inline">20% من المهارات التي تجلب 80% من الدرجات</b> وفق هذا الترتيب المكثف (ساعتان يوميًا):
+        </div>
+        <div class="rd"><span class="d">اليوم 1 و2</span><b class="t">المشتقات وفخاخ النحو — 8 درجات</b>احفظ جدول المشتقات الستة وجدول الفخاخ في هذا الدليل وحل 6 قطع نحو من النماذج الاسترشادية.</div>
+        <div class="rd"><span class="d">اليوم 3</span><b class="t">الدرجات المضمونة — 11 درجة</b>أتقن قوالب التعبير (التقرير الصحفي + النص الإقناعي 3 فقرات) + قواعد الخط (نسخ ورقعة) + جدول الإملاء المختصر.</div>
+        <div class="rd"><span class="d">اليوم 4</span><b class="t">النصوص والقراءة — 21 درجة</b>راجع نصوص المنهج الستة (النثرية والشعرية) وتدرب على علاقات الجمل، الحقيقة والرأي، العاطفة، وسر الجمال.</div>
+        <div class="rd"><span class="d">اليوم 5 و6</span><b class="t">المحاكاة الفعلية</b>حل 3 نماذج بوكليت كاملة بزمن حقيقي (نموذجان في اليوم الخامس، ونموذج في السادس) مع تصحيح فوري للأخطاء.</div>
+        <div class="rd"><span class="d">اليوم 7</span><b class="t">ليلة الامتحان</b>راجع أخطاءك في النماذج الثلاثة وخرائط النحو والإملاء فقط، ثم نم مبكرًا.</div>
+      </div>
+    </div>
+
+    <div class="note reveal" style="margin-top:20px">
+      <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.5v5c0 4-2.8 7.5-7 8.5-4.2-1-7-4.5-7-8.5v-5z"/></svg> تسلسل الأولوية في الطوارئ</div>
+      النحو (8) + التعبير والخط والإملاء (11) = <b>19 درجة قابلة للاسترجاع في 3 أيام</b>، ثم النصوص والقراءة (21 درجة) بمراجعة منظّمة — لا تبدأ من الصفر أبدًا.
+    </div>
+
+    <h3 class="blk reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span> خلاصة القسم الثالث: ثلاث أدوات تُدير 27 يومًا</h3>
+
+    <div class="roadmap">
+      <div class="rm reveal" style="--rc:#4E7B6A"><span class="no"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="tx"><b>جدول الأسبوع × 4</b><span>مهمة يومية 60–90 دقيقة + مربع تحقق + شريط إنجاز أسبوعي ولفتة لولي الأمر.</span></span></div>
+      <div class="rm reveal d1" style="--rc:#4E7B6A"><span class="no"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 119 3.6 7 7 0 0020.5 14.5z"/></svg></span><span class="tx"><b>ليلة 15 يناير</b><span>4 فترات محددة من الصباح حتى التاسعة مساءً + نوم مبكر وراحة تامة.</span></span></div>
+      <div class="rm reveal d2" style="--rc:#C08552"><span class="no"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span><span class="tx"><b>زر الإنقاذ السريع</b><span>7 أيام مكثفة بقاعدة 20/80 حين يضيق الوقت — ترتيب ثابت لا يُغيَّر.</span></span></div>
+      <div class="rm reveal d3" style="--rc:#57635C"><span class="no"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg></span><span class="tx"><b>دفتر الأخطاء</b><span>من 20 ديسمبر حتى 14 يناير، وهو المرجع الوحيد ليلة الامتحان.</span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== القسم الرابع ==================== -->
+<section class="block" id="s4" style="--sec:#57635C">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-tag">القسم الرابع</span><span class="sec-no">04</span></div>
+    <h2 class="sec-title reveal">خريطة إدارة الوقت داخل لجنة الامتحان</h2>
+    <p class="sec-q reveal">السبت 16 يناير 2027م | 9:00 – 11:30 ص</p>
+    <p class="sec-lede reveal">إجمالي زمن اللجنة <b>150 دقيقة</b> (ساعتان ونصف). السر في إنهاء كراسة البوكليت بأعلى جودة ودون توتر هو الالتزام الصارم بميزانية كل فرع، وترك 10 دقائق كاملة للمراجعة الشاملة قبل بدء فقرة الإملاء الرسمية في تمام الساعة 11:10 صباحًا.</p>
+    <div class="sec-rule reveal"></div>
+
+    <div class="tl">
+      <div class="tl-item reveal">
+        <div class="tl-time">9:00 – 9:08</div>
+        <div class="tl-node"><span class="clock"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></div>
+        <div class="tl-card"><div class="hd"><b>البيانات والاستكشاف</b><span class="pill">8 دقائق</span></div>
+          <p>كتابة البيانات أسفل الصفحة الأولى فقط، عدّ الصفحات الـ 10، وقراءة سريعة هادئة للورقة كلها لاختيار موضوع التعبير الإبداعي مبكرًا.</p></div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-time">9:08 – 9:33</div>
+        <div class="tl-node"><span class="clock"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></div>
+        <div class="tl-card"><div class="hd"><b>القراءة (نص 1 + نص 2)</b><span class="pill">25 دقيقة</span></div>
+          <p>تخصيص ~13 دقيقة للنص الأول و12 دقيقة للثاني؛ قراءة الفقرة مرتين، حسم الاختيارات بدقة السياق، وكتابة الإجابات المقالية مدعومة من النص.</p></div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-time">9:33 – 9:58</div>
+        <div class="tl-node"><span class="clock"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></div>
+        <div class="tl-card"><div class="hd"><b>النصوص (نثر + شعر)</b><span class="pill">25 دقيقة</span></div>
+          <p>~12 دقيقة للنثر و13 دقيقة للشعر؛ ربط العاطفة بالألفاظ، بيان سر الجمال كاملًا، وتوضيح القيم والتطبيق الحياتي بوضوح.</p></div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-time">9:58 – 10:23</div>
+        <div class="tl-node"><span class="clock"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></div>
+        <div class="tl-card"><div class="hd"><b>النحو</b><span class="pill">25 دقيقة</span></div>
+          <p>قراءة القطعة بفهم كامل، تجريب الإعراب والاستخراج في مسودة ص10 عند الحاجة، التأكد من ضبط الفعل المبني للمجهول وحذف ياء المنقوص.</p></div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-time">10:23 – 10:53</div>
+        <div class="tl-node"><span class="clock"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></div>
+        <div class="tl-card"><div class="hd"><b>التعبير (وظيفي + إبداعي)</b><span class="pill">30 دقيقة</span></div>
+          <p>5 دقائق للتخطيط السريع في مسودة ص10، ثم 7 دقائق للوظيفي (3–5 أسطر)، و18 دقيقة للإبداعي (3 فقرات مترابطة بعلامات الترقيم).</p></div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-time">10:53 – 11:00</div>
+        <div class="tl-node"><span class="clock"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></div>
+        <div class="tl-card"><div class="hd"><b>الخط العربي</b><span class="pill">7 دقائق</span></div>
+          <p>كتابة جملة خط النسخ بتأنٍ (3 دقائق) ثم خط الرقعة مع تطبيق قواعد النقاط والسنون والطمس والسطر (4 دقائق).</p></div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-time">11:00 – 11:10</div>
+        <div class="tl-node"><span class="clock"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></div>
+        <div class="tl-card"><div class="hd"><b>المراجعة الشاملة</b><span class="pill">10 دقائق</span></div>
+          <p>فحص الكراسة صفحةً صفحة (من ص1 إلى ص9) للتأكد من عدم ترك أي سؤال، وعدم تظليل دائرتين في أي سؤال موضوعي.</p></div>
+      </div>
+      <div class="tl-item hot reveal">
+        <div class="tl-time">11:10 – 11:30</div>
+        <div class="tl-node"><span class="clock"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></div>
+        <div class="tl-card"><div class="hd"><b>منطقة الإملاء الرسمية</b><span class="pill">20 دقيقة — الإملاء (رسميًا)</span></div>
+          <p>القراءة الأولى: الإنصات الكامل لفهم المعنى دون كتابة. الثانية: الكتابة الدقيقة. الثالثة: مراجعة الهمزات والألف اللينة وعلامات الترقيم.</p></div>
+      </div>
+    </div>
+
+    <h3 class="blk reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1.5 12.5H4.5z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg></span> قائمة تحقق سريعة لحقيبة ليلة الامتحان وصباح اللجنة</h3>
+
+    <div class="grid-2">
+      <div class="checklist reveal" data-week="bag">
+        <div class="cl-h"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1.5 12.5H4.5z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg> تجهيز الحقيبة — ليلة الجمعة 15 يناير</div>
+        <div class="cl-body">
+          <label class="task"><input class="task-ck" type="checkbox" data-task="bag-1"><span class="box"></span><span class="txt">بطاقة رقم الجلوس (في حافظة شفافة آمنة).</span></label>
+          <label class="task"><input class="task-ck" type="checkbox" data-task="bag-2"><span class="box"></span><span class="txt">قلمان جاف أزرق موثوقان (لا ينقطان حبرًا) + قلم احتياطي ثالث.</span></label>
+          <label class="task"><input class="task-ck" type="checkbox" data-task="bag-3"><span class="box"></span><span class="txt">مسطرة شفافة بسيطة لتنظيم الكتابة دون تسطير مبالغ فيه.</span></label>
+          <label class="task"><input class="task-ck" type="checkbox" data-task="bag-4"><span class="box"></span><span class="txt">ساعة يد عادية (غير ذكية) لمتابعة التوقيت داخل اللجنة.</span></label>
+          <label class="task"><input class="task-ck" type="checkbox" data-task="bag-5"><span class="box"></span><span class="txt">ترك المزيل (الكوريكتور) والهاتف المحمول في المنزل تمامًا.</span></label>
+        </div>
+        <div class="week-f">
+          <div class="week-prog"><div class="track"><div class="week-fill"></div></div><span class="week-count">أُنجز 0 من 5</span></div>
+        </div>
+      </div>
+
+      <div class="checklist reveal d1" data-week="mor">
+        <div class="cl-h sage"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> روتين صباح اللجنة — السبت 16 يناير</div>
+        <div class="cl-body">
+          <label class="task"><input class="task-ck" type="checkbox" data-task="mor-1"><span class="box"></span><span class="txt">الاستيقاظ مبكرًا وتناول إفطار خفيف ومتوازن مع شرب الماء.</span></label>
+          <label class="task"><input class="task-ck" type="checkbox" data-task="mor-2"><span class="box"></span><span class="txt">تجنب المراجعة الجماعية المتوترة أمام بوابة المدرسة.</span></label>
+          <label class="task"><input class="task-ck" type="checkbox" data-task="mor-3"><span class="box"></span><span class="txt">الوصول قبل الموعد بـ 25–30 دقيقة ومعرفة رقم اللجنة والمقعد.</span></label>
+          <label class="task"><input class="task-ck" type="checkbox" data-task="mor-4"><span class="box"></span><span class="txt">التسمية والهدوء، وعدّ صفحات كراسة البوكليت الـ 10 فور استلامها.</span></label>
+          <label class="task"><input class="task-ck" type="checkbox" data-task="mor-5"><span class="box"></span><span class="txt">مراجعة الكراسة قبل التسليم والتأكد من كتابة البيانات أسفل ص1 فقط.</span></label>
+        </div>
+        <div class="week-f">
+          <div class="week-prog"><div class="track"><div class="week-fill"></div></div><span class="week-count">أُنجز 0 من 5</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-top:24px">
+      <div class="note cool reveal">
+        <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> ميزانية اللجنة في سطر</div>
+        <b>150 دقيقة</b> = 8 (بيانات) + 25 (قراءة) + 25 (نصوص) + 25 (نحو) + 30 (تعبير) + 7 (خط) + 10 (مراجعة) + <b>20 (إملاء)</b>.
+      </div>
+      <div class="note cool reveal d1">
+        <div class="nt"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg> مفاتيح الدرجة الأربع</div>
+        <b>الفهم</b> 17 درجة + <b>التطبيق</b> 10 + <b>المستويات العليا</b> 7 + <b>التذكر</b> 6 = 40 درجة موزّعة على فروعك الستة.
+      </div>
+    </div>
+
+    <div class="closing reveal">
+      <h3>★ كلمة ختامية بالتوفيق</h3>
+      <p>أنت الآن تمتلك الخريطة الكاملة للامتحان، وأسرار التصحيح، وخطة الإنقاذ اليومية، وميزانية الوقت بالدقيقة. توكّل على الله، وثق بقدرتك، وابدأ اليوم الأول من خطتك بهدوء وثبات —</p>
+      <div class="finale">الدرجة النهائية <span>(40 / 40)</span> في متناول يدك.</div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <b>الدليل الذهبي وخطة الإنقاذ في اللغة العربية</b> — الشهادة الإعدادية — الفصل الدراسي الأول 2026 / 2027 م<br>
+  الإرشاد الطلابي — لجنة الشهادة الإعدادية · إنجاز الدليل: السبت 16 يناير 2027م — 40/40
+</footer>
+
+<button id="toTop" type="button" aria-label="العودة إلى الأعلى">↑</button>
+
+<!-- شريط تبويبات سفلي للجوال -->
+<nav class="tabbar nav-links" aria-label="تنقل الأقسام">
+  <a href="#intro"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h7a3 3 0 013 3v11a2.5 2.5 0 00-2.5-2.5H4z"/><path d="M20 5h-3a3 3 0 00-3 3v11a2.5 2.5 0 012.5-2.5H20z"/></svg><span>المقدمة</span></a>
+  <a href="#s1"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span>الأرقام</span></a>
+  <a href="#s2"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 10v10"/></svg><span>الفروع</span></a>
+  <a href="#s3"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>الخطة</span></a>
+  <a href="#s4"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>اللجنة</span></a>
+</nav>
+
+<script src="app.js"></script>
+<script src="plan.js"></script>
+</body>
+</html>
