@@ -1,3 +1,4 @@
+@import url('plex.css');
 /* ===== الدليل الذهبي — موقع تفاعلي RTL — لوحة ميرمية هادئة ===== */
 @font-face { font-family:'Cairo'; font-weight:400; font-style:normal; font-display:swap;
   src:url('cairo-400-arabic.woff2') format('woff2'); unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF; }
@@ -14,7 +15,6 @@
 @font-face { font-family:'Cairo'; font-weight:900; font-style:normal; font-display:swap;
   src:url('cairo-900-arabic.woff2') format('woff2'); unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF; }
 @font-face { font-family:'Cairo'; font-weight:900; font-display:swap; src:url('cairo-900-latin.woff2') format('woff2'); }
-@import url('plex.css');
 
 :root{
   --primary:#3E5C50; --primary-dark:#2E4238; --primary-deep:#24362D;
