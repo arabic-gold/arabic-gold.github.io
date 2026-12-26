@@ -768,7 +768,313 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
   .tbl-wrap{ position:relative; }
 }
 
+
+/* ===== نموذج تسجيل الطالب / ولي الأمر + تكامل لعبة حسام 3D ===== */
+.nav-user-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--sage-soft);color:var(--primary-dark);
+  border:1px solid var(--sage-line);border-radius:999px;
+  padding:6px 12px;font-family:inherit;font-size:12.5px;font-weight:700;
+  cursor:pointer;transition:.2s ease;white-space:nowrap;
+}
+.nav-user-btn:hover{background:#e3efe6;border-color:var(--sage)}
+.nav-user-btn.done{background:#E8F4EC;color:#1F4D36;border-color:#B7D9C2}
+.nav-user-btn .dot{width:7px;height:7px;border-radius:50%;background:var(--clay)}
+.nav-user-btn.done .dot{background:#2D8A57}
+
+.hero-cta-row{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+  gap:12px;margin:20px auto 0;max-width:760px;
+}
+.hero-cta-row .btn-start{margin:0}
+/* زر يد تحكم PlayStation / Xbox للانتقال المباشر للعبة */
+.btn-game-hero{
+  position:relative;display:inline-flex;align-items:center;gap:13px;
+  background:linear-gradient(180deg,#232A3B 0%,#151A26 58%,#0D111A 100%);
+  color:#F8FAFC;text-decoration:none;
+  border:2px solid #35415C;border-radius:999px;
+  padding:11px 22px 11px 16px;
+  font-family:'Cairo',sans-serif;font-weight:800;font-size:15px;
+  box-shadow:
+    0 6px 0 #090C12,
+    0 12px 26px rgba(13,17,26,.42),
+    inset 0 1px 0 rgba(255,255,255,.18),
+    inset 0 -2px 6px rgba(0,112,209,.25);
+  transition:transform .16s ease, box-shadow .16s ease, border-color .2s ease;
+  cursor:pointer;overflow:hidden;
+}
+.btn-game-hero::before{
+  content:'';position:absolute;top:0;left:18%;right:18%;height:3px;border-radius:0 0 6px 6px;
+  background:linear-gradient(90deg,#0070D1,#38BDF8,#10B981);
+  box-shadow:0 0 12px rgba(56,189,248,.85);
+}
+.btn-game-hero:hover{
+  transform:translateY(-2px);
+  border-color:#38BDF8;
+  box-shadow:
+    0 8px 0 #090C12,
+    0 16px 30px rgba(0,112,209,.35),
+    inset 0 1px 0 rgba(255,255,255,.26),
+    inset 0 -2px 10px rgba(56,189,248,.35);
+}
+.btn-game-hero:active{
+  transform:translateY(3px);
+  box-shadow:
+    0 2px 0 #090C12,
+    0 5px 12px rgba(13,17,26,.35),
+    inset 0 2px 6px rgba(0,0,0,.45);
+}
+.btn-game-hero .gp-pad-icon{
+  width:46px;height:36px;flex-shrink:0;
+  filter:drop-shadow(0 3px 6px rgba(0,0,0,.5));
+}
+.btn-game-hero .g-text{text-align:right;line-height:1.25}
+.btn-game-hero .g-sub{
+  display:block;font-family:'IBM Plex Sans Arabic',sans-serif;
+  font-size:11.5px;font-weight:500;color:#93C5FD;margin-top:2px;
+}
+.btn-game-hero .gp-cluster{
+  display:grid;grid-template-columns:repeat(3,11px);grid-template-rows:repeat(3,11px);
+  gap:1px;align-items:center;justify-items:center;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+  border-radius:50%;padding:5px;flex-shrink:0;
+}
+.gp-dot{
+  width:10px;height:10px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:7px;font-weight:900;line-height:1;box-shadow:0 1px 2px rgba(0,0,0,.6);
+}
+.gp-dot.t{grid-column:2;grid-row:1;background:#10B981;color:#052E16}
+.gp-dot.s{grid-column:1;grid-row:2;background:#EC4899;color:#500724}
+.gp-dot.c{grid-column:3;grid-row:2;background:#EF4444;color:#450A0A}
+.gp-dot.x{grid-column:2;grid-row:3;background:#3B82F6;color:#EFF6FF}
+
+.reg-section{
+  padding:34px 18px 18px;background:linear-gradient(180deg,#EFF5F0 0%,#F6F7F2 100%);
+  border-bottom:1px solid var(--sage-line);
+}
+.reg-card{
+  max-width:960px;margin:0 auto;background:#fff;
+  border:1px solid var(--sage-line);border-radius:22px;
+  box-shadow:0 12px 32px rgba(36,54,45,.07);overflow:hidden;
+}
+.reg-head{
+  background:linear-gradient(135deg,var(--primary-deep),var(--primary));
+  color:#fff;padding:20px 24px;display:flex;flex-wrap:wrap;
+  align-items:center;justify-content:space-between;gap:12px;
+}
+.reg-head h2{margin:0;font-family:'Cairo',sans-serif;font-size:20px;font-weight:800;display:flex;align-items:center;gap:9px}
+.reg-head p{margin:4px 0 0;font-size:13.5px;color:#DCE8DF}
+.reg-sync-pill{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  color:#fff;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600;
+}
+.reg-body{padding:22px 24px}
+.role-switch{
+  display:inline-flex;gap:8px;background:var(--sage-soft);
+  padding:5px;border-radius:14px;border:1px solid var(--sage-line);
+  margin-bottom:18px;
+}
+.role-btn{
+  border:none;background:transparent;color:var(--primary-dark);
+  padding:9px 18px;border-radius:10px;font-family:'Cairo',sans-serif;
+  font-size:14px;font-weight:800;cursor:pointer;transition:.2s ease;
+}
+.role-btn.active{
+  background:var(--primary);color:#fff;box-shadow:0 4px 12px rgba(62,92,80,.22);
+}
+.reg-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:14px;
+}
+.reg-field{display:flex;flex-direction:column;gap:6px}
+.reg-field label{font-size:13px;font-weight:700;color:var(--primary-dark)}
+.reg-field label .req{color:var(--brick)}
+.reg-field input,.reg-field select{
+  width:100%;padding:11px 13px;border-radius:12px;
+  border:1.5px solid #D5E0D8;background:#FAFBF8;
+  font-family:inherit;font-size:14px;color:#1F2E27;
+  transition:border-color .2s,box-shadow .2s;box-sizing:border-box;
+}
+.reg-field input:focus,.reg-field select:focus{
+  outline:none;border-color:var(--primary);background:#fff;
+  box-shadow:0 0 0 3px rgba(62,92,80,.12);
+}
+.reg-footer{
+  margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;
+  justify-content:space-between;gap:12px;
+}
+.reg-submit{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--primary);color:#fff;border:none;border-radius:12px;
+  padding:12px 24px;font-family:'Cairo',sans-serif;font-size:15px;font-weight:800;
+  cursor:pointer;transition:.2s ease;
+}
+.reg-submit:hover{background:var(--primary-dark);transform:translateY(-1px)}
+.reg-msg{font-size:13px;font-weight:600;color:var(--primary)}
+.reg-msg.err{color:var(--brick)}
+.reg-done-bar{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;
+  background:#EFF7F1;border:1.5px solid #B9DCC4;border-radius:16px;padding:16px 20px;
+}
+.reg-done-info{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.reg-done-badge{
+  background:var(--primary);color:#fff;padding:4px 11px;border-radius:999px;
+  font-size:12px;font-weight:700;
+}
+.reg-done-actions{display:flex;gap:8px;flex-wrap:wrap}
+.reg-mini-btn{
+  border:1px solid var(--sage-line);background:#fff;color:var(--primary-dark);
+  padding:8px 14px;border-radius:10px;font-family:inherit;font-size:13px;font-weight:700;
+  cursor:pointer;
+}
+.reg-mini-btn.accent{background:var(--clay);color:#fff;border-color:var(--clay)}
+
+/* بطاقة تسجيل سريعة داخل نافذة تحديد المستوى */
+.modal-reg-box{
+  background:var(--clay-soft);border:1.5px solid var(--clay-line);
+  border-radius:16px;padding:14px 16px;margin-bottom:18px;
+}
+.modal-reg-box h4{margin:0 0 8px;font-family:'Cairo',sans-serif;font-size:14.5px;color:var(--clay-deep)}
+.modal-reg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.modal-reg-grid input,.modal-reg-grid select{
+  padding:9px 11px;border-radius:10px;border:1px solid #DECBB0;
+  background:#fff;font-family:inherit;font-size:13.5px;width:100%;box-sizing:border-box;
+}
+.modal-reg-ok{
+  background:#EFF7F1;border:1px solid #B9DCC4;color:#1F4D36;
+  border-radius:12px;padding:10px 14px;margin-bottom:16px;font-size:13px;font-weight:700;
+  display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;
+}
+
+/* بطاقة لعبة حسام داخل خطة المذاكرة */
+.game-plan-card{
+  margin:18px 0;padding:18px 20px;border-radius:18px;
+  background:linear-gradient(135deg,#24362D 0%,#3E5C50 65%,#537364 100%);
+  color:#fff;border:1px solid rgba(230,210,172,.35);
+  box-shadow:0 10px 24px rgba(36,54,45,.18);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;
+}
+.game-plan-card h4{margin:0 0 6px;font-family:'Cairo',sans-serif;font-size:17px;color:#F5E5C3}
+.game-plan-card p{margin:0;font-size:13px;line-height:1.7;color:#E5EFE8;max-width:520px}
+.game-launch-btn{
+  position:relative;display:inline-flex;align-items:center;gap:10px;
+  background:linear-gradient(180deg,#232A3B 0%,#141925 60%,#0B0F17 100%);
+  color:#F8FAFC;text-decoration:none;border:2px solid #38BDF8;border-radius:999px;
+  padding:10px 18px;font-family:'Cairo',sans-serif;font-weight:900;font-size:13.5px;
+  box-shadow:0 5px 0 #070A10, 0 10px 20px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.2);
+  transition:transform .15s ease, box-shadow .15s ease;white-space:nowrap;
+}
+.game-launch-btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #070A10, 0 14px 24px rgba(0,112,209,.4), inset 0 1px 0 rgba(255,255,255,.25)}
+.game-launch-btn:active{transform:translateY(3px);box-shadow:0 2px 0 #070A10}
+.game-launch-btn svg{width:28px;height:22px;flex-shrink:0}
+.pday-row.game-row{
+  background:#FAF4EA;border:1px solid #EADCC3;border-radius:10px;padding:8px 10px;margin-top:6px;
+}
+.pday-game-link{
+  display:inline-flex;align-items:center;gap:5px;margin-right:8px;
+  background:linear-gradient(180deg,#232A3B,#111622);color:#F8FAFC;text-decoration:none;
+  border:1.5px solid #38BDF8;font-size:11px;font-weight:800;padding:3px 10px;border-radius:999px;
+  box-shadow:0 2px 0 #070A10;transition:.15s ease;
+}
+.pday-game-link:hover{transform:translateY(-1px);border-color:#10B981}
+
+/* نافذة تأكيد داخلية بديلة لـ confirm() */
+.gg-confirm-ov{
+  position:fixed;inset:0;background:rgba(20,32,26,.55);backdrop-filter:blur(4px);
+  display:none;align-items:center;justify-content:center;z-index:9999;padding:16px;
+}
+.gg-confirm-ov.open{display:flex}
+.gg-confirm-box{
+  background:#fff;border-radius:18px;max-width:390px;width:100%;padding:22px;
+  box-shadow:0 20px 48px rgba(0,0,0,.25);text-align:center;border:1px solid var(--sage-line);
+}
+.gg-confirm-box h4{margin:0 0 8px;font-family:'Cairo',sans-serif;font-size:18px;color:var(--primary-deep)}
+.gg-confirm-box p{margin:0 0 18px;font-size:14px;color:#4B5B53}
+.gg-confirm-btns{display:flex;gap:10px;justify-content:center}
+.gg-confirm-btns button{
+  border:none;border-radius:10px;padding:9px 18px;font-family:'Cairo',sans-serif;
+  font-size:14px;font-weight:700;cursor:pointer;
+}
+.gg-confirm-btns .yes{background:var(--brick);color:#fff}
+.gg-confirm-btns .no{background:var(--sage-soft);color:var(--primary-dark)}
+
+/* إشعار toast عائم */
+.gg-toast{
+  position:fixed;bottom:22px;left:22px;z-index:9998;
+  background:var(--primary-deep);color:#fff;padding:11px 18px;
+  border-radius:12px;font-size:13.5px;font-weight:600;
+  box-shadow:0 12px 28px rgba(0,0,0,.22);opacity:0;transform:translateY(14px);
+  pointer-events:none;transition:.25s ease;max-width:340px;
+}
+.gg-toast.show{opacity:1;transform:translateY(0)}
+
+/* بوابة قفل التفاعل الإلزامية قبل تسجيل البيانات */
+body.gg-locked{
+  overflow:hidden !important;
+}
+body.gg-locked > *:not(#registerSection):not(#ggToast):not(#ggConfirmOv){
+  filter:blur(5px);
+  pointer-events:none !important;
+  user-select:none !important;
+}
+body.gg-locked #registerSection{
+  position:fixed;inset:0;z-index:9500;
+  background:rgba(19,31,25,.84);backdrop-filter:blur(7px);
+  display:flex;align-items:center;justify-content:center;
+  padding:20px 14px;overflow-y:auto;border-bottom:none;
+}
+body.gg-locked #registerSection .reg-card{
+  width:100%;max-width:740px;margin:auto;
+  box-shadow:0 28px 64px rgba(0,0,0,.45);
+  border:2px solid rgba(226,181,118,.55);
+  animation:ggGateIn .28s ease;
+}
+.reg-lock-banner{
+  display:none;margin-bottom:14px;padding:10px 14px;border-radius:12px;
+  background:#FFF7E8;border:1px solid #EBD0A0;color:#6E471B;
+  font-size:13px;font-weight:700;align-items:center;gap:8px;
+}
+body.gg-locked .reg-lock-banner{display:flex}
+.role-switch{flex-wrap:wrap}
+@keyframes ggGateIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+
+@media print{
+  .reg-section,.nav-user-btn,.btn-game-hero,.gg-confirm-ov,.gg-toast{display:none!important}
+}
+
+/* صندوق التسجيل بحساب جوجل داخل بوابة التسجيل */
+.g-auth-box{
+  margin-bottom:16px;padding:12px 14px;border-radius:14px;
+  background:#F8FAFC;border:1px solid #DCE5DF;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;
+}
+.g-auth-btn{
+  display:inline-flex;align-items:center;gap:10px;
+  background:#fff;color:#1F2937;border:1.5px solid #CBD5E1;border-radius:10px;
+  padding:8px 16px;font-family:'Cairo',sans-serif;font-size:13.5px;font-weight:800;
+  cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.06);transition:.18s ease;
+}
+.g-auth-btn:hover{border-color:#4285F4;background:#F8FBFF;transform:translateY(-1px)}
+.g-auth-verified{
+  display:none;align-items:center;gap:10px;width:100%;
+  background:#EFFAF3;border:1px solid #B7E4C7;color:#1B4332;
+  border-radius:12px;padding:9px 12px;font-size:12.5px;font-weight:700;
+}
+.g-auth-verified.show{display:flex;flex-wrap:wrap;justify-content:space-between}
+.g-auth-avatar{width:28px;height:28px;border-radius:50%;object-fit:cover;border:1px solid #86EFAC}
+.g-auth-clear{
+  border:none;background:#fff;color:#475569;border:1px solid #CBD5E1;
+  border-radius:8px;padding:4px 10px;font-family:'Cairo',sans-serif;
+  font-size:11.5px;font-weight:700;cursor:pointer;
+}
+.g-auth-divider{
+  display:flex;align-items:center;gap:10px;margin:0 0 14px;
+  color:#64748B;font-size:12px;font-weight:700;
+}
+.g-auth-divider::before,.g-auth-divider::after{content:'';flex:1;height:1px;background:#E2E8F0}
 </style>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
 <body>
 
@@ -785,6 +1091,7 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
     <a href="#s4">داخل اللجنة</a>
   </div>
   <div class="nav-actions">
+    <button type="button" class="nav-user-btn" id="userNavPill"><span class="dot"></span><span id="userNavLabel">سجّل بياناتك</span></button>
     <span id="taskBadge">إنجازك <b>0/40</b></span>
     <button class="btn-print" onclick="window.print()">طباعة / PDF</button>
   </div>
@@ -818,10 +1125,32 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
     </div>
   </div>
 
-  <button class="btn-start" id="startPlan" type="button">
-    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
-    <span>ابدأ مذاكرة من الآن<span class="bs-sub">خطة مخصصة لك خلال 30 ثانية — وفق مستواك والوقت المتبقي</span></span>
-  </button>
+  <div class="hero-cta-row">
+    <button class="btn-start" id="startPlan" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+      <span>ابدأ مذاكرة من الآن<span class="bs-sub">خطة مخصصة لك خلال 30 ثانية — وفق مستواك والوقت المتبقي</span></span>
+    </button>
+    <a class="btn-game-hero" id="heroGameBtn" href="https://hossam-ar.github.io/" target="_blank" rel="noopener noreferrer" aria-label="افتح لعبة حسام اللغة العربية 3D مباشرة">
+      <svg class="gp-pad-icon" viewBox="0 0 64 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M18 8H46C52.5 8 57.5 13 59.2 20.5L61.4 31.8C62.2 36.2 59.3 40.5 55.1 41.2C52.3 41.7 49.5 40.3 47.9 37.8L43.5 31H20.5L16.1 37.8C14.5 40.3 11.7 41.7 8.9 41.2C4.7 40.5 1.8 36.2 2.6 31.8L4.8 20.5C6.5 13 11.5 8 18 8Z" fill="#2A3348" stroke="#64748B" stroke-width="2.2"/>
+        <rect x="24" y="11" width="16" height="4.5" rx="2.2" fill="#0EA5E9"/>
+        <path d="M17 16V26M12 21H22" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="46" cy="16.5" r="2.3" fill="#10B981"/>
+        <circle cx="51" cy="21" r="2.3" fill="#EF4444"/>
+        <circle cx="46" cy="25.5" r="2.3" fill="#3B82F6"/>
+        <circle cx="41" cy="21" r="2.3" fill="#EC4899"/>
+        <circle cx="25.5" cy="26.5" r="3.4" fill="#111827" stroke="#94A3B8" stroke-width="1.5"/>
+        <circle cx="38.5" cy="26.5" r="3.4" fill="#111827" stroke="#94A3B8" stroke-width="1.5"/>
+      </svg>
+      <span class="g-text">لعبة حسام اللغة العربية 3D<span class="g-sub">انتقل مباشرة إلى رابط اللعبة ↗</span></span>
+      <span class="gp-cluster" aria-hidden="true">
+        <span class="gp-dot t">▲</span>
+        <span class="gp-dot s">■</span>
+        <span class="gp-dot c">●</span>
+        <span class="gp-dot x">✕</span>
+      </span>
+    </a>
+  </div>
 
   <div class="benefits">
     <div class="ben"><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h7a3 3 0 013 3v11a2.5 2.5 0 00-2.5-2.5H4z"/><path d="M20 5h-3a3 3 0 00-3 3v11a2.5 2.5 0 012.5-2.5H20z"/></svg></span><span>فهم الورقة الامتحانية</span></div>
@@ -829,6 +1158,105 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
     <div class="ben"><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span><span>خطة إنقاذ 27 يومًا</span></div>
   </div>
 </header>
+
+<!-- ==================== تسجيل بيانات الطالب أو ولي الأمر ==================== -->
+<section class="reg-section" id="registerSection">
+  <div class="reg-card">
+    <div class="reg-head">
+      <div>
+        <h2>📋 تسجيل بيانات الطالب أو ولي الأمر</h2>
+        <p>سجّل بياناتك لحفظ خطتك المخصصة ومتابعة تقدمك في المهام الـ 40 مع الأستاذ حسام حلمي</p>
+      </div>
+      <span class="reg-sync-pill" id="syncStatusPill">☁️ جاهز للربط بـ Google Sheets</span>
+    </div>
+    <div class="reg-body">
+      <div id="regDoneView" style="display:none">
+        <div class="reg-done-bar">
+          <div class="reg-done-info">
+            <span class="reg-done-badge" id="regDoneRole">طالب</span>
+            <div>
+              <strong id="regDoneName" style="font-size:15.5px;color:#1F2E27"></strong>
+              <div id="regDoneMeta" style="font-size:12.5px;color:#4B5B53;margin-top:2px"></div>
+            </div>
+          </div>
+          <div class="reg-done-actions">
+            <button type="button" class="reg-mini-btn accent" id="regOpenPlanBtn">⚡ افتح خطة المذاكرة وتحديد المستوى</button>
+            <button type="button" class="reg-mini-btn" id="regEditBtn">✏️ تعديل البيانات</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="reg-lock-banner" id="regLockBanner">
+        <span>🔒</span>
+        <span>يرجى تسجيل بياناتك أولًا (طالب أو ولي أمر أو غير ذلك) لفتح الدليل التفاعلي وخطة المذاكرة واللعبة.</span>
+      </div>
+
+      <form id="studentRegForm" novalidate>
+        <div class="g-auth-box" id="googleAuthBox">
+          <div style="font-size:12.5px;font-weight:700;color:#2E453B">
+            تسجيل سريع بحساب Google <span style="display:block;font-size:11px;font-weight:500;color:#5B6D64">يجلب اسمك وبريدك تلقائيًا ثم تكمل صفتك ورقم الواتساب</span>
+          </div>
+          <div id="googleBtnHost">
+            <button type="button" class="g-auth-btn" id="googleFallbackBtn">
+              <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+              <span>المتابعة بحساب Google</span>
+            </button>
+          </div>
+          <div class="g-auth-verified" id="googleVerifiedBar">
+            <div style="display:flex;align-items:center;gap:8px">
+              <img class="g-auth-avatar" id="googleAvatarImg" alt="" style="display:none">
+              <span id="googleVerifiedText"></span>
+            </div>
+            <button type="button" class="g-auth-clear" id="googleClearBtn">تغيير الحساب</button>
+          </div>
+        </div>
+        <div class="g-auth-divider">أو أكمل بياناتك مباشرة</div>
+
+        <div class="role-switch" role="tablist" aria-label="اختر صفة المسجل">
+          <button type="button" class="role-btn active" data-role="طالب">🎓 أنا طالب (3 إعدادي)</button>
+          <button type="button" class="role-btn" data-role="ولي أمر">👨‍👩‍👧‍👦 أنا ولي أمر</button>
+          <button type="button" class="role-btn" data-role="غير ذلك">👤 غير ذلك</button>
+        </div>
+
+        <div class="reg-grid">
+          <div class="reg-field" id="wrapOtherRole" style="display:none">
+            <label for="regOtherRole">حدّد صفتك / من أنت؟ <span class="req">*</span></label>
+            <input type="text" id="regOtherRole" placeholder="مثال: معلم لغة عربية، موجه، طالب ثانوي، زائر...">
+          </div>
+          <div class="reg-field">
+            <label for="regFullName" id="lblFullName">الاسم الثلاثي للطالب <span class="req">*</span></label>
+            <input type="text" id="regFullName" placeholder="مثال: أحمد محمد عبد الرحمن" required>
+          </div>
+          <div class="reg-field" id="wrapStudentName" style="display:none">
+            <label for="regStudentName">اسم الطالب / الطالبة <span class="req">*</span></label>
+            <input type="text" id="regStudentName" placeholder="مثال: سلمى أحمد محمد">
+          </div>
+          <div class="reg-field">
+            <label for="regPhone" id="lblPhone">رقم الهاتف / الواتساب <span class="req">*</span></label>
+            <input type="tel" id="regPhone" placeholder="010xxxxxxxx" dir="ltr" style="text-align:right" required>
+          </div>
+          <div class="reg-field" id="wrapParentPhone">
+            <label for="regParentPhone">رقم ولي الأمر (اختياري للمتابعة)</label>
+            <input type="tel" id="regParentPhone" placeholder="011xxxxxxxx" dir="ltr" style="text-align:right">
+          </div>
+          <div class="reg-field">
+            <label for="regSchool">المحافظة أو المدرسة</label>
+            <input type="text" id="regSchool" placeholder="مثال: القاهرة — مدرسة ...">
+          </div>
+          <div class="reg-field">
+            <label for="regEmail">البريد الإلكتروني (يُملأ تلقائيًا مع Google أو اختياري)</label>
+            <input type="email" id="regEmail" placeholder="name@gmail.com" dir="ltr" style="text-align:right">
+          </div>
+        </div>
+
+        <div class="reg-footer">
+          <button type="submit" class="reg-submit" id="regSubmitBtn">✅ حفظ البيانات والانتقال لتحديد المستوى</button>
+          <span class="reg-msg" id="regMsg"></span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
 
 <!-- ==================== المقدمة ==================== -->
 <section class="block" id="intro" style="--sec:#3E5C50">
@@ -1742,6 +2170,9 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
     if (!ck.classList || !ck.classList.contains('task-ck')) return;
     if (ck.checked) checked.add(ck.dataset.task); else checked.delete(ck.dataset.task);
     refreshProgress();
+    if (window.ggSyncProgress) {
+      window.ggSyncProgress(checked.size, document.querySelectorAll('input.task-ck').length || 40);
+    }
   });
 
   function restore() {
@@ -1753,8 +2184,14 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
 
   var resetBtn = document.getElementById('resetTasks');
   if (resetBtn) resetBtn.addEventListener('click', function () {
-    if (!confirm('هل تريد تصفير كل علامات الإنجاز؟')) return;
-    checked.clear(); restore();
+    if (window.ggConfirm) {
+      window.ggConfirm('هل تريد تصفير كل علامات الإنجاز الـ 40؟', function () {
+        checked.clear(); restore();
+        if (window.ggSyncProgress) window.ggSyncProgress(0, document.querySelectorAll('input.task-ck').length || 40);
+      });
+    } else {
+      checked.clear(); restore();
+    }
   });
 
   /* ---------- العدّ التنازلي للامتحان ---------- */
@@ -1907,14 +2344,468 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
 
 </script>
 <script>
-/* ===== «ابدأ مذاكرة من الآن» — ماسح تحديد المستوى + توليد خطة مخصصة ===== */
+/* ===== إعدادات الربط بـ Google Sheets ولعبة حسام اللغة العربية 3D ===== */
+window.GOLDEN_GUIDE_CONFIG = {
+  // الصق هنا رابط تطبيق الويب (Web App URL) من Google Apps Script بعد النشر (ينتهي بـ /exec)
+  APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbwNVd_TxyHucWfTRVm16-Ox3B5lKGrN6Ta3cMIaLNQOuG8dNufY31bVIIx4h2PGl06jCw/exec',
+  // رابط لعبة حسام اللغة العربية 3D المستضافة
+  HOSSAM_GAME_URL: 'https://hossam-ar.github.io/',
+  // الصق هنا معرّف عميل جوجل (Google OAuth Client ID) بعد إنشائه من Google Cloud Console
+  // مثال: '1234567890-abcdefg.apps.googleusercontent.com'
+  GOOGLE_CLIENT_ID: '239695607142-ti25ab2apbeb0cpda15a22bsv5ot39ph.apps.googleusercontent.com'
+};
+
+/* ===== نافذة تأكيد داخلية + إشعارات + محرك التسجيل والمزامنة مع Google Sheets ===== */
+(function () {
+  'use strict';
+
+  var USER_STORE = 'golden-guide-user-v1';
+  var PLAN_STORE = 'golden-guide-plan-v1';
+  var TASK_STORE = 'golden-guide-arabic-tasks-v1';
+  var progressTimer = null;
+
+  // السماح بتمرير رابط API عبر عنوان الصفحة إن وُجد (?api=...)
+  try {
+    var params = new URLSearchParams(window.location.search);
+    if (params.get('api')) window.GOLDEN_GUIDE_CONFIG.APPS_SCRIPT_URL = params.get('api').trim();
+    if (params.get('gid')) window.GOLDEN_GUIDE_CONFIG.GOOGLE_CLIENT_ID = params.get('gid').trim();
+    if (params.get('game')) window.GOLDEN_GUIDE_CONFIG.HOSSAM_GAME_URL = params.get('game').trim();
+  } catch (e) {}
+
+  function showToast(msg) {
+    var t = document.getElementById('ggToast');
+    if (!t) {
+      t = document.createElement('div');
+      t.id = 'ggToast';
+      t.className = 'gg-toast';
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._tm);
+    t._tm = setTimeout(function () { t.classList.remove('show'); }, 3400);
+  }
+  window.ggToast = showToast;
+
+  window.ggConfirm = function (message, onYes) {
+    var ov = document.getElementById('ggConfirmOv');
+    if (!ov) {
+      ov = document.createElement('div');
+      ov.id = 'ggConfirmOv';
+      ov.className = 'gg-confirm-ov';
+      ov.innerHTML =
+        '<div class="gg-confirm-box" role="dialog" aria-modal="true">' +
+          '<h4>تأكيد الإجراء</h4>' +
+          '<p id="ggConfirmText"></p>' +
+          '<div class="gg-confirm-btns">' +
+            '<button type="button" class="yes" id="ggConfirmYes">نعم، متابعة</button>' +
+            '<button type="button" class="no" id="ggConfirmNo">إلغاء</button>' +
+          '</div>' +
+        '</div>';
+      document.body.appendChild(ov);
+    }
+    document.getElementById('ggConfirmText').textContent = message;
+    ov.classList.add('open');
+    var yesBtn = document.getElementById('ggConfirmYes');
+    var noBtn = document.getElementById('ggConfirmNo');
+    function cleanup() {
+      ov.classList.remove('open');
+      yesBtn.onclick = null;
+      noBtn.onclick = null;
+    }
+    yesBtn.onclick = function () { cleanup(); if (onYes) onYes(); };
+    noBtn.onclick = cleanup;
+  };
+
+  function getUser() {
+    try { return JSON.parse(localStorage.getItem(USER_STORE) || 'null'); } catch (e) { return null; }
+  }
+  function saveUser(u) {
+    if (!u.studentId) u.studentId = 'STD-' + Date.now().toString(36).toUpperCase();
+    try { localStorage.setItem(USER_STORE, JSON.stringify(u)); } catch (e) {}
+    return u;
+  }
+  window.ggGetUser = getUser;
+  window.ggSaveUser = saveUser;
+
+  function setSyncPill(text) {
+    var pill = document.getElementById('syncStatusPill');
+    if (pill) pill.textContent = text;
+  }
+
+  function sendToSheets(action, extra) {
+    var url = (window.GOLDEN_GUIDE_CONFIG && window.GOLDEN_GUIDE_CONFIG.APPS_SCRIPT_URL) || '';
+    var u = getUser() || {};
+    var tasksCount = 0;
+    try {
+      var arr = JSON.parse(localStorage.getItem(TASK_STORE) || '[]');
+      if (Array.isArray(arr)) tasksCount = arr.length;
+    } catch (e) {}
+    var totalTasks = document.querySelectorAll('input.task-ck').length || 40;
+
+    var payload = Object.assign({
+      action: action,
+      studentId: u.studentId || ('VIS-' + Date.now().toString(36).toUpperCase()),
+      role: u.role || 'طالب',
+      fullName: u.fullName || '',
+      studentName: u.studentName || u.fullName || '',
+      phone: u.phone || '',
+      parentPhone: u.parentPhone || '',
+      school: u.school || '',
+      doneCount: tasksCount,
+      totalCount: totalTasks,
+      progressPct: Math.round((tasksCount / totalTasks) * 100)
+    }, extra || {});
+
+    if (!url || url.indexOf('http') !== 0) {
+      setSyncPill('💾 محفوظ محليًا (أضف رابط Apps Script للمزامنة)');
+      return Promise.resolve({ localOnly: true });
+    }
+
+    setSyncPill('⏳ جارٍ المزامنة مع Google Sheets...');
+    return fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    })
+      .then(function () {
+        setSyncPill('✅ تمت المزامنة مع Google Sheets');
+        return { ok: true };
+      })
+      .catch(function () {
+        setSyncPill('⚠️ محفوظ محليًا (تعذّر الاتصال مؤقتًا)');
+        return { ok: false };
+      });
+  }
+  window.ggSendToSheets = sendToSheets;
+
+  window.ggSyncProgress = function (done, total) {
+    clearTimeout(progressTimer);
+    progressTimer = setTimeout(function () {
+      var u = getUser();
+      if (!u || !u.fullName) return;
+      sendToSheets('progress', {
+        doneCount: done,
+        totalCount: total,
+        progressPct: Math.round((done / Math.max(1, total)) * 100)
+      });
+    }, 2000);
+  };
+
+  window.ggTrackGameClick = function (source) {
+    sendToSheets('game_click', { source: source || 'الموقع' });
+  };
+
+  /* ---------- تهيئة فورم تسجيل الطالب / ولي الأمر / غير ذلك + قفل التفاعل ---------- */
+  var currentRole = 'طالب';
+
+  function updateInteractionGate(isRegistered) {
+    if (isRegistered) {
+      document.body.classList.remove('gg-locked');
+    } else {
+      document.body.classList.add('gg-locked');
+    }
+  }
+
+  // حماية إضافية تمنع أي تفاعل خارج نافذة التسجيل طالما المستخدم لم يسجل بعد
+  document.addEventListener('click', function (e) {
+    if (!document.body.classList.contains('gg-locked')) return;
+    var sec = document.getElementById('registerSection');
+    if (sec && !sec.contains(e.target)) {
+      e.preventDefault();
+      e.stopPropagation();
+      showToast('يرجى تسجيل بياناتك أولًا لفتح الموقع والتفاعل معه.');
+    }
+  }, true);
+
+  function applyRoleUI(role) {
+    if (role === 'ولي أمر') currentRole = 'ولي أمر';
+    else if (role === 'غير ذلك' || (typeof role === 'string' && role.indexOf('غير ذلك') === 0)) currentRole = 'غير ذلك';
+    else currentRole = 'طالب';
+
+    document.querySelectorAll('.role-btn').forEach(function (b) {
+      b.classList.toggle('active', b.dataset.role === currentRole);
+    });
+    var isParent = currentRole === 'ولي أمر';
+    var isOther = currentRole === 'غير ذلك';
+    var lblFull = document.getElementById('lblFullName');
+    var lblPhone = document.getElementById('lblPhone');
+    var wrapStudent = document.getElementById('wrapStudentName');
+    var wrapParent = document.getElementById('wrapParentPhone');
+    var wrapOther = document.getElementById('wrapOtherRole');
+    var inpFull = document.getElementById('regFullName');
+    var inpOther = document.getElementById('regOtherRole');
+
+    if (lblFull) {
+      lblFull.innerHTML = (isParent ? 'اسم ولي الأمر' : (isOther ? 'الاسم الكامل' : 'الاسم الثلاثي للطالب')) + ' <span class="req">*</span>';
+    }
+    if (inpFull) {
+      inpFull.placeholder = isParent ? 'مثال: أ. محمد عبد الرحمن' : (isOther ? 'مثال: أ. حسام محمد' : 'مثال: أحمد محمد عبد الرحمن');
+    }
+    if (lblPhone) {
+      lblPhone.innerHTML = (isParent ? 'رقم واتساب ولي الأمر' : 'رقم الهاتف / الواتساب') + ' <span class="req">*</span>';
+    }
+    if (wrapStudent) wrapStudent.style.display = isParent ? 'flex' : 'none';
+    if (wrapParent) wrapParent.style.display = (!isParent && !isOther) ? 'flex' : 'none';
+    if (wrapOther) wrapOther.style.display = isOther ? 'flex' : 'none';
+    if (isOther && inpOther) {
+      setTimeout(function () { inpOther.focus(); }, 50);
+    }
+  }
+
+  function renderUserViews() {
+    var u = getUser();
+    var form = document.getElementById('studentRegForm');
+    var done = document.getElementById('regDoneView');
+    var navPill = document.getElementById('userNavPill');
+    var navLabel = document.getElementById('userNavLabel');
+    var isRegistered = !!(u && u.fullName && u.phone);
+
+    updateInteractionGate(isRegistered);
+
+    if (isRegistered) {
+      if (form) form.style.display = 'none';
+      if (done) done.style.display = 'block';
+      var rEl = document.getElementById('regDoneRole');
+      var nEl = document.getElementById('regDoneName');
+      var mEl = document.getElementById('regDoneMeta');
+      if (rEl) rEl.textContent = u.role || 'طالب';
+      if (nEl) nEl.textContent = u.role === 'ولي أمر'
+        ? (u.fullName + ' (ولي أمر الطالب: ' + (u.studentName || '—') + ')')
+        : u.fullName;
+      if (mEl) mEl.textContent = 'واتساب: ' + (u.phone || '—') + (u.school ? '  •  ' + u.school : '');
+      if (navPill) navPill.classList.add('done');
+      if (navLabel) navLabel.textContent = (u.studentName || u.fullName).split(' ')[0];
+    } else {
+      if (form) form.style.display = 'block';
+      if (done) done.style.display = 'none';
+      if (navPill) navPill.classList.remove('done');
+      if (navLabel) navLabel.textContent = 'سجّل بياناتك';
+    }
+  }
+  window.ggRenderUserViews = renderUserViews;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    // تحديث رابط اللعبة في زر البطل
+    var heroGame = document.getElementById('heroGameBtn');
+    if (heroGame) {
+      heroGame.href = window.GOLDEN_GUIDE_CONFIG.HOSSAM_GAME_URL;
+      heroGame.addEventListener('click', function () { window.ggTrackGameClick('الواجهة الرئيسية'); });
+    }
+
+    document.querySelectorAll('.role-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () { applyRoleUI(btn.dataset.role); });
+    });
+
+    var navPill = document.getElementById('userNavPill');
+    if (navPill) {
+      navPill.addEventListener('click', function () {
+        var sec = document.getElementById('registerSection');
+        if (sec) window.scrollTo({ top: sec.getBoundingClientRect().top + window.scrollY - 74, behavior: 'smooth' });
+      });
+    }
+
+    var editBtn = document.getElementById('regEditBtn');
+    if (editBtn) {
+      editBtn.addEventListener('click', function () {
+        var u = getUser() || {};
+        var baseRole = u.roleBase || ((u.role || '').indexOf('غير ذلك') === 0 ? 'غير ذلك' : (u.role || 'طالب'));
+        applyRoleUI(baseRole);
+        var f = document.getElementById('studentRegForm');
+        var d = document.getElementById('regDoneView');
+        if (document.getElementById('regOtherRole')) {
+          var extracted = u.otherRole || ((u.role || '').indexOf('غير ذلك:') === 0 ? u.role.replace(/^غير ذلك:\s*/, '') : '');
+          document.getElementById('regOtherRole').value = extracted;
+        }
+        if (document.getElementById('regFullName')) document.getElementById('regFullName').value = u.fullName || '';
+        if (document.getElementById('regStudentName')) document.getElementById('regStudentName').value = u.studentName || '';
+        if (document.getElementById('regPhone')) document.getElementById('regPhone').value = u.phone || '';
+        if (document.getElementById('regParentPhone')) document.getElementById('regParentPhone').value = u.parentPhone || '';
+        if (document.getElementById('regSchool')) document.getElementById('regSchool').value = u.school || '';
+        if (document.getElementById('regEmail')) document.getElementById('regEmail').value = u.email || '';
+        if (f) f.style.display = 'block';
+        if (d) d.style.display = 'none';
+      });
+    }
+
+    var openPlanBtn = document.getElementById('regOpenPlanBtn');
+    if (openPlanBtn) {
+      openPlanBtn.addEventListener('click', function () {
+        var startBtn = document.getElementById('startPlan');
+        if (startBtn) startBtn.click();
+      });
+    }
+
+    var regForm = document.getElementById('studentRegForm');
+    if (regForm) {
+      regForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var msg = document.getElementById('regMsg');
+        var otherRole = currentRole === 'غير ذلك'
+          ? (document.getElementById('regOtherRole').value || '').trim()
+          : '';
+        var fullName = (document.getElementById('regFullName').value || '').trim();
+        var studentName = currentRole === 'ولي أمر'
+          ? (document.getElementById('regStudentName').value || '').trim()
+          : fullName;
+        var phone = (document.getElementById('regPhone').value || '').trim();
+        var parentPhone = (document.getElementById('regParentPhone').value || '').trim();
+        var school = (document.getElementById('regSchool').value || '').trim();
+        var email = (document.getElementById('regEmail') ? document.getElementById('regEmail').value : '').trim();
+
+        if (currentRole === 'غير ذلك' && otherRole.length < 2) {
+          msg.className = 'reg-msg err';
+          msg.textContent = 'يرجى تحديد صفتك في خانة (حدّد صفتك / من أنت؟).';
+          var inpO = document.getElementById('regOtherRole');
+          if (inpO) inpO.focus();
+          return;
+        }
+        if (fullName.length < 3) {
+          msg.className = 'reg-msg err';
+          msg.textContent = 'يرجى كتابة الاسم الكامل (3 أحرف على الأقل).';
+          return;
+        }
+        if (currentRole === 'ولي أمر' && studentName.length < 2) {
+          msg.className = 'reg-msg err';
+          msg.textContent = 'يرجى كتابة اسم الطالب / الطالبة.';
+          return;
+        }
+        if (phone.replace(/\D/g, '').length < 9) {
+          msg.className = 'reg-msg err';
+          msg.textContent = 'يرجى إدخال رقم هاتف / واتساب صحيح.';
+          return;
+        }
+
+        var finalRole = currentRole === 'غير ذلك' ? ('غير ذلك: ' + otherRole) : currentRole;
+        var existing = getUser() || {};
+        var saved = saveUser({
+          studentId: existing.studentId || '',
+          role: finalRole,
+          roleBase: currentRole,
+          otherRole: otherRole,
+          fullName: fullName,
+          studentName: studentName,
+          phone: phone,
+          parentPhone: currentRole === 'طالب' ? parentPhone : '',
+          school: school,
+          email: email
+        });
+
+        msg.className = 'reg-msg';
+        msg.textContent = 'تم حفظ بياناتك وفتح الموقع بنجاح ✓';
+        renderUserViews();
+        sendToSheets('register', saved);
+        showToast('أهلًا بك يا ' + (saved.studentName || saved.fullName) + ' — تم فتح الدليل وخطة المذاكرة!');
+
+        setTimeout(function () {
+          var startBtn = document.getElementById('startPlan');
+          if (startBtn) startBtn.click();
+        }, 450);
+      });
+    }
+
+    // ---------- تفعيل زر التسجيل بحساب Google (Google Identity Services) ----------
+    function decodeJwtUtf8(token) {
+      try {
+        var base64Url = token.split('.')[1];
+        var base64 = base64Url.replace(/-/g, '+').replace(/_/g, '/');
+        var bin = atob(base64);
+        var bytes = new Uint8Array(bin.length);
+        for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return JSON.parse(new TextDecoder('utf-8').decode(bytes));
+      } catch (err) {
+        return null;
+      }
+    }
+
+    function applyGoogleProfile(profile) {
+      if (!profile) return;
+      var inpName = document.getElementById('regFullName');
+      var inpEmail = document.getElementById('regEmail');
+      var bar = document.getElementById('googleVerifiedBar');
+      var txt = document.getElementById('googleVerifiedText');
+      var av = document.getElementById('googleAvatarImg');
+      var host = document.getElementById('googleBtnHost');
+      if (inpName && profile.name && !inpName.value.trim()) inpName.value = profile.name;
+      if (inpEmail && profile.email) inpEmail.value = profile.email;
+      if (txt) txt.textContent = '✅ تم جلب حساب Google: ' + (profile.name || '') + (profile.email ? ' (' + profile.email + ')' : '');
+      if (av && profile.picture) { av.src = profile.picture; av.style.display = 'inline-block'; }
+      if (bar) bar.classList.add('show');
+      if (host) host.style.display = 'none';
+      showToast('تم جلب اسمك وبريدك من Google — اختر صفتك وأدخل رقم الواتساب للإكمال ✓');
+    }
+
+    var gClear = document.getElementById('googleClearBtn');
+    if (gClear) {
+      gClear.addEventListener('click', function () {
+        var bar = document.getElementById('googleVerifiedBar');
+        var host = document.getElementById('googleBtnHost');
+        var inpEmail = document.getElementById('regEmail');
+        if (bar) bar.classList.remove('show');
+        if (host) host.style.display = 'block';
+        if (inpEmail) inpEmail.value = '';
+      });
+    }
+
+    var gFallback = document.getElementById('googleFallbackBtn');
+    if (gFallback) {
+      gFallback.addEventListener('click', function () {
+        var cid = (window.GOLDEN_GUIDE_CONFIG && window.GOLDEN_GUIDE_CONFIG.GOOGLE_CLIENT_ID) || '';
+        if (!cid) {
+          showToast('لتفعيل زر Google أضف GOOGLE_CLIENT_ID في إعدادات الملف، أو سجّل مباشرة بالخانات بالأسفل.');
+        } else if (location.protocol === 'file:') {
+          showToast('زر Google يعمل على رابط الموقع المنشور (https://) فقط؛ يمكنك التسجيل يدويًا هنا.');
+        } else {
+          showToast('جارٍ تحميل خدمة Google Sign-In... تأكد من اتصالك بالإنترنت أو سجّل يدويًا.');
+        }
+      });
+    }
+
+    function initGoogleSignIn() {
+      var cid = (window.GOLDEN_GUIDE_CONFIG && window.GOLDEN_GUIDE_CONFIG.GOOGLE_CLIENT_ID) || '';
+      var host = document.getElementById('googleBtnHost');
+      if (!cid || !host || location.protocol === 'file:') return;
+      if (window.google && window.google.accounts && window.google.accounts.id) {
+        try {
+          window.google.accounts.id.initialize({
+            client_id: cid,
+            callback: function (resp) {
+              if (resp && resp.credential) {
+                var prof = decodeJwtUtf8(resp.credential);
+                applyGoogleProfile(prof);
+              }
+            }
+          });
+          host.innerHTML = '';
+          window.google.accounts.id.renderButton(host, {
+            theme: 'outline',
+            size: 'large',
+            shape: 'pill',
+            text: 'continue_with',
+            locale: 'ar'
+          });
+        } catch (e) {}
+      } else {
+        setTimeout(initGoogleSignIn, 500);
+      }
+    }
+
+    applyRoleUI('طالب');
+    renderUserViews();
+    initGoogleSignIn();
+    if (window.GOLDEN_GUIDE_CONFIG.APPS_SCRIPT_URL) {
+      setSyncPill('☁️ متصل بـ Google Sheets');
+    }
+  });
+})();
+
+/* ===== «ابدأ مذاكرة من الآن» — ماسح تحديد المستوى + توليد خطة مخصصة مرتبطة بلعبة حسام 3D ===== */
 (function () {
   'use strict';
 
   var STORE = 'golden-guide-plan-v1';
   var EXAM = new Date('2027-01-16T09:00:00+02:00');
   var MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
-  var DAYNAMES = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
 
   var BRANCHES = {
     tabir: { name: 'التعبير', grade: 7, tab: 't-tabir' },
@@ -1928,7 +2819,7 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
 
   var QUESTIONS = [
     { id: 'level', n: 1, q: 'كيف تصف مستواك الحالي في اللغة العربية؟', type: 'single', required: true, opts: [
-      { v: 'beginner',      t: 'مبتدئ', d: ' بدأت المراجعة متأخرًا أو الأساس غير متين' },
+      { v: 'beginner',      t: 'مبتدئ', d: 'بدأت المراجعة متأخرًا أو الأساس غير متين' },
       { v: 'intermediate',  t: 'متوسط', d: 'المنهج واضح لي لكني أخطئ في الفخاخ' },
       { v: 'advanced',      t: 'متقدم', d: 'أراجع وأريد ضبط التفاصيل وسرعة الإجابة' }
     ]},
@@ -1950,10 +2841,11 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
   var answers = null;
   var els = {};
 
-  /* ---------- أدوات ---------- */
-  function daysLeft() {
-    return Math.ceil((EXAM.getTime() - Date.now()) / 86400000);
+  function getGameUrl() {
+    return (window.GOLDEN_GUIDE_CONFIG && window.GOLDEN_GUIDE_CONFIG.HOSSAM_GAME_URL) || 'https://hossam-ar.github.io/';
   }
+
+  function daysLeft() { return Math.ceil((EXAM.getTime() - Date.now()) / 86400000); }
   function fmtDate(d) { return d.getDate() + ' ' + MONTHS[d.getMonth()]; }
   function fmtRange(a, b) {
     if (a.getMonth() === b.getMonth()) return a.getDate() + '–' + b.getDate() + ' ' + MONTHS[b.getMonth()];
@@ -1977,34 +2869,37 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
     target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/>',
     list: '<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>',
     print: '<path d="M6 9V3h12v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 17h10v4H7z"/>',
-    edit: '<path d="M4 20h4L19 9a2.1 2.1 0 00-3-3L5 17z"/>',
-    close: '<path d="M6 6l12 12M18 6L6 18"/>'
+    edit: '<path d="M4 20h4L19 9a2.1 2.1 0 00-3-3L5 17z"/>'
   };
 
-  /* ---------- تحديد الأولويات ---------- */
   function pickWeak(a) {
     if (a.branches && a.branches.length) return a.branches.slice();
     if (a.level === 'beginner') return ['nahw', 'imla', 'tabir'];
     if (a.level === 'intermediate') return ['nahw', 'imla'];
-    return ['qira', 'nusus']; // متقدم: ركّز على الأعلى درجة لضمان الكاملة
+    return ['qira', 'nusus'];
   }
   function levelName(v) {
     return v === 'beginner' ? 'مبتدئ' : v === 'advanced' ? 'متقدم' : 'متوسط';
   }
+  function modelsName(v) {
+    return v === '0' ? 'لا — أول مرة' : v === '1' ? 'مرة أو مرتين' : '3 نماذج أو أكثر';
+  }
 
-  /* ---------- توليد المراحل ---------- */
+  /* ---------- توليد المراحل مع دمج لعبة حسام اللغة العربية 3D ---------- */
   function buildPhases(a, weak, days) {
     var today = startOfToday();
     var last = new Date(EXAM.getTime()); last.setHours(0, 0, 0, 0);
-    last = addDays(last, -1); // 15 يناير ليلة الامتحان
-    var span = Math.max(1, Math.round((last - today) / 86400000)); // أيام فعلية حتى 15 يناير
+    last = addDays(last, -1);
+    var span = Math.max(1, Math.round((last - today) / 86400000));
     var phases = [];
+    var gameMin = parseInt(a.daily, 10) >= 120 ? 20 : (parseInt(a.daily, 10) >= 75 ? 15 : 10);
 
     var nightTask = {
       title: 'ليلة الامتحان — الجمعة 15 يناير',
       tasks: [
         'مراجعة «دفتر الأخطاء المتكررة» فقط — بلا أي مصدر جديد',
         'خرائط المشتقات الستة + جدول فخاخ النحو + قواعد الإملاء الأربع',
+        '🎮 جولة تنشيط خفيفة (10 د) في «لعبة حسام اللغة العربية 3D» لبطاقات المكتبة فقط دون إجهاد',
         'تجهيز الحقيبة (القلمان + بطاقة الجلوس) ثم نوم مبكر 7–8 ساعات'
       ],
       note: 'الجدول الكامل لفترات اليوم في قسم «لوحة إنجاز ليلة الامتحان».',
@@ -2016,27 +2911,29 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
       var p2 = Math.round(span * 0.30);
       var p3 = Math.max(2, span - p1 - p2 - 1);
       phases = [
-        { title: 'التأسيس: المشتقات والثوابت', from: 0, to: p1 - 1,
+        { title: 'التأسيس: المشتقات والثوابت + تدريب اللعبة', from: 0, to: p1 - 1,
           tasks: [
             'خريطة المشتقات الستة حفظًا وتطبيقًا (اسم الفاعل أولًا)',
             'جدول أخطر فخاخ النحو — حل قطع قصيرة يوميًا',
             'قواعد الإملاء الأربع (الألف اللينة والهمزات)',
+            '🎮 تطبيق يومي (' + gameMin + ' د) في «لعبة حسام اللغة العربية 3D» لتثبيت المشتقات والإعراب بالتكرار المتباعد',
             'افتح «دفتر الأخطاء» وسجّل كل خطأ من اليوم الأول'
           ],
-          note: a.level === 'beginner' ? 'أنت مبتدئ: خصص أول ' + p1 + ' يومًا للأساس فقط — لا تسرع إلى النماذج قبل تثبيت المشتقات.' : 'الأساس أولًا: خطأ المشتقات يكلفك 8 درجات كاملة.',
+          note: a.level === 'beginner' ? 'أنت مبتدئ: خصص أول ' + p1 + ' يومًا للأساس + جولات التأسيس في لعبة حسام.' : 'الأساس أولًا: خطأ المشتقات يكلفك 8 درجات كاملة.',
           goto: '#s2' },
-        { title: 'فروعك الأصعب أولًا', from: p1, to: p1 + p2 - 1,
+        { title: 'فروعك الأصعب أولًا + تحديات لعبة حسام', from: p1, to: p1 + p2 - 1,
           tasks: [
             'تركيز مكثف على: ' + weak.map(function (k) { return BRANCHES[k].name; }).join('، '),
             'حفظ نصوص المنهج الستة (الصداقة، خير جليس، تحية للشباب، تاج الفضائل، اصنع بيدك مجدك)',
             'قوالب التعبير: التقرير الصحفي + النص الإقناعي 3 فقرات',
-            'ورشة خط النسخ والرقعة: 5 جمل يوميًا'
+            '🎮 خصص ' + gameMin + ' دقيقة يوميًا داخل «لعبة حسام اللغة العربية 3D» لحل أسئلة ' + weak.map(function (k) { return BRANCHES[k].name; }).join(' و') + ' + سبورة الخط (نسخ ورقعة)'
           ],
-          note: 'قاعدة 20/80: الفروع التي تجدها صعبة تحمل الدرجات الكبرى في خطتك.',
+          note: 'قاعدة 20/80: الجمع بين القراءة من الدليل والحل التفاعلي في لعبة حسام يثبّت المعلومة ضعفَيْن.',
           goto: '#s2' },
-        { title: 'المحاكاة الفعلية بالمؤقت', from: p1 + p2, to: p1 + p2 + p3,
+        { title: 'المحاكاة الفعلية بالمؤقت + وضع فارس الحسام', from: p1 + p2, to: p1 + p2 + p3,
           tasks: [
             a.models === '0' ? 'ابدأ بنموذج واحد فقط للتعوّد على الزمن، ثم ازد' : (a.models === '1' ? 'نماذج بوكليت كاملة يوميًا بالمؤقت (9:00–11:30 تخيلًا)' : 'نماذج يومية مع تركيز على سرعة الإجابة والمراجعة'),
+            '🎮 تحدّي «فارس الحسام» الزمني (' + gameMin + ' د يوميًا) لرفع سرعة الاختيار من متعدد والأسئلة المقالية',
             'تصحيح فوري وتسجيل كل خطأ في «دفتر الأخطاء المتكررة»',
             'تدريب تقسيم الوقت: قراءة 25 + نصوص 25 + نحو 25 + تعبير 30'
           ],
@@ -2048,31 +2945,31 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
       var q1 = Math.max(2, Math.round(span * 0.40));
       var q2 = Math.max(2, span - q1 - 1);
       phases = [
-        { title: 'تركيز 20/80 على الدرجات الكبرى', from: 0, to: q1 - 1,
+        { title: 'تركيز 20/80 على الدرجات الكبرى + لعبة حسام', from: 0, to: q1 - 1,
           tasks: [
             'الأولوية: ' + weak.map(function (k) { return BRANCHES[k].name; }).join('، ') + ' (وفق وزن درجاتها)',
             'المشتقات + الفخاخ + الإملاء: مراجعة الجداول في هذا الدليل',
+            '🎮 تدريب تفاعلي يومي (' + gameMin + ' د) في «لعبة حسام اللغة العربية 3D» على فروعك الأصعب وسبورة الخط',
             'قوالب التعبير والخط — حفظ وتطبيق قصير يوميًا'
           ],
           note: 'الوقت محدود: ' + days + ' يومًا فقط — نبدأ من الأعلى عائدًا ولا نبدأ من الصفر.',
           goto: '#s2' },
-        { title: 'محاكاة يومية + تصحيح', from: q1, to: q1 + q2 - 1,
+        { title: 'محاكاة يومية + تحدي فارس الحسام', from: q1, to: q1 + q2 - 1,
           tasks: [
             'نموذج بوكليت كامل كل يوم بالمؤقت أو نصفان في اليوم عند ضيق الوقت',
-            'تصحيح فوري + مراجعة أخطاء اليوم قبل النوم',
-            'إغلاق «دفتر الأخطاء» تدريجيًا: كل خطأ مكتوب لا يتكرر'
+            '🎮 جولة «فارس الحسام» (' + gameMin + ' د) لاختبار السرعة وكشف الفخاخ المتبقية',
+            'تصحيح فوري + مراجعة أخطاء اليوم قبل النوم'
           ],
           note: 'المراجعة من دفترك أهم من أي مصدر جديد.',
           goto: '#s3' },
         Object.assign({ from: span - 1, to: span - 1 }, nightTask)
       ];
     } else {
-      /* الطوارئ: الترتيب الثابت من زر الإنقاذ — يومًا بيوم */
       var seq = [
-        { t: 'المشتقات وفخاخ النحو — 8 درجات', k: ['احفظ جدول المشتقات الستة وجدول الفخاخ', 'حل 6 قطع نحو من النماذج الاسترشادية'], goto: '#s2' },
-        { t: 'الدرجات المضمونة — 11 درجة', k: ['قوالب التعبير: التقرير + الإقناع 3 فقرات', 'قواعد الخط (نسخ ورقعة) + جدول الإملاء المختصر'], goto: '#s2' },
-        { t: 'النصوص والقراءة — 21 درجة', k: ['راجع نصوص المنهج الستة', 'علاقات الجمل + الحقيقة والرأي + العاطفة + سر الجمال'], goto: '#s2' },
-        { t: 'المحاكاة الفعلية', k: ['حل نماذج بوكليت كاملة بزمن حقيقي', 'تصحيح فوري للأخطاء'], goto: '#s3' }
+        { t: 'المشتقات وفخاخ النحو — 8 درجات', k: ['احفظ جدول المشتقات الستة وجدول الفخاخ', '🎮 جولة مركزة (15 د) في لعبة حسام 3D على النحو والمشتقات'], goto: '#s2' },
+        { t: 'الدرجات المضمونة — 11 درجة', k: ['قوالب التعبير: التقرير + الإقناع 3 فقرات', '🎮 تمرين سبورة الخط (نسخ ورقعة) والإملاء في لعبة حسام 3D'], goto: '#s2' },
+        { t: 'النصوص والقراءة — 21 درجة', k: ['راجع نصوص المنهج الستة وعلاقات الجمل', '🎮 حل جولة قراءة ونصوص في لعبة حسام 3D'], goto: '#s2' },
+        { t: 'المحاكاة الفعلية + فارس الحسام', k: ['حل نماذج بوكليت كاملة بزمن حقيقي', '🎮 تحدي فارس الحسام الزمني وتصحيح فوري للأخطاء'], goto: '#s3' }
       ];
       var total = Math.max(1, span);
       var cursor = 0;
@@ -2082,14 +2979,13 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
         var end = Math.min(total - 2, cursor + take - 1);
         if (end < cursor) break;
         phases.push({ title: seq[i].t, from: cursor, to: end, tasks: seq[i].k, goto: seq[i].goto,
-          note: i === 0 ? 'خطة الطوارئ بقاعدة 20/80 — الترتيب ثابت لا يُغيَّر.' : '' });
+          note: i === 0 ? 'خطة الطوارئ بقاعدة 20/80 — مدعومة بلعبة حسام 3D للتثبيت السريع.' : '' });
         cursor = end + 1;
       }
       phases.push(Object.assign({ from: total - 1, to: total - 1 }, nightTask));
     }
 
-    /* تحويل فترات الأيام إلى تواريخ */
-    var start = addDays(today, 1); // يبدأ غدًا
+    var start = addDays(today, 1);
     phases.forEach(function (p) {
       p.range = fmtRange(addDays(start, p.from), addDays(start, p.to));
       p.len = (p.to - p.from + 1);
@@ -2097,16 +2993,17 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
     return phases;
   }
 
-  /* ---------- جدول اليوم النموذجي ---------- */
+  /* ---------- جدول اليوم النموذجي (يتضمن حصة يومية للعبة حسام 3D) ---------- */
   function buildDaily(a, weak, days) {
     var daily = parseInt(a.daily, 10);
-    var reserve = Math.max(5, Math.round(daily * 0.10)); // دفتر الأخطاء والمراجعة
-    var pool = daily - reserve;
+    var gameMin = daily >= 120 ? 20 : (daily >= 75 ? 15 : 10);
+    var reserve = Math.max(5, Math.round(daily * 0.10));
+    var pool = Math.max(15, daily - reserve - gameMin);
     var weights = {};
     ORDER.forEach(function (k) {
       var w = BRANCHES[k].grade;
       if (weak.indexOf(k) !== -1) w = w * 2.6;
-      if (days < 8 && (k === 'khat' || k === 'imla')) w = w * 1.4; // طوارئ: الإملاء والخط سريعو الربح
+      if (days < 8 && (k === 'khat' || k === 'imla')) w = w * 1.4;
       weights[k] = w;
     });
     var sum = ORDER.reduce(function (s, k) { return s + weights[k]; }, 0);
@@ -2114,28 +3011,25 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
       var min = Math.max(2, Math.round(pool * weights[k] / sum));
       return { key: k, name: BRANCHES[k].name, min: min, weak: weak.indexOf(k) !== -1, tab: BRANCHES[k].tab };
     }).sort(function (x, y) { return y.min - x.min; });
-    /* موازنة المجموع على pool */
     var diff = pool - rows.reduce(function (s, r) { return s + r.min; }, 0);
     rows[0].min = Math.max(2, rows[0].min + diff);
-    rows.push({ key: '_rev', name: 'دفتر الأخطاء', min: reserve, weak: false, tab: null, isRev: true });
+    rows.push({ key: '_game', name: '🎮 لعبة حسام اللغة العربية 3D', min: gameMin, weak: false, tab: null, isGame: true });
+    rows.push({ key: '_rev', name: 'دفتر الأخطاء والمراجعة', min: reserve, weak: false, tab: null, isRev: true });
     return rows;
   }
 
-  /* ---------- أول خطوات اليوم ---------- */
   function firstSteps(a, weak, dailyRows, days) {
     var top = weak[0];
     var topRow = dailyRows.filter(function (r) { return r.key === top; })[0] || dailyRows[0];
-    var steps = [
-      'ابدأ اليوم بـ<b>' + topRow.name + '</b> لمدة <b>' + topRow.min + ' دقيقة</b> وفق الجدول أدناه — أهم فرع لديك حاليًا.',
-      'افتح <b>دفتر الأخطاء</b> (ورقة جديدة اليوم) واكتب فيه كل خطأ تقابله — من اليوم حتى 14 يناير.',
-      days < 8
-        ? 'اختم يومك بـ<b>10 دقائق مراجعة</b> لجدول الفخاخ + قواعد الإملاء — ثم غدًا نكمل الترتيب.'
-        : 'اختم يومك بـ<b>10 دقائق مراجعة</b> لدفتر الأخطاء وتسجيل ما تعلمته.'
+    var gameRow = dailyRows.filter(function (r) { return r.key === '_game'; })[0];
+    var gMin = gameRow ? gameRow.min : 15;
+    return [
+      'ابدأ اليوم بـ<b>' + topRow.name + '</b> لمدة <b>' + topRow.min + ' دقيقة</b> من الدليل الذهبي — أهم فرع لديك حاليًا.',
+      'انتقل فورًا إلى <b>🎮 لعبة حسام اللغة العربية 3D</b> لمدة <b>' + gMin + ' دقيقة</b> للتطبيق العملي على ' + topRow.name + ' وتثبيت الإجابات.',
+      'افتح <b>دفتر الأخطاء</b> واكتب فيه كل خطأ واجهته في الدليل أو اللعبة، واختم بـ<b>' + (days < 8 ? '10 دقائق مراجعة سريعة للفخاخ والإملاء' : 'مراجعة سريعة قبل النوم') + '</b>.'
     ];
-    return steps;
   }
 
-  /* ---------- بناء كامل الخطة ---------- */
   function buildPlan(a) {
     var days = daysLeft();
     var weak = pickWeak(a);
@@ -2149,7 +3043,6 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
     };
   }
 
-  /* ---------- عرض النافذة ---------- */
   function ensureModal() {
     if (els.overlay) return els.overlay;
     var ov = el('div', 'plan-overlay');
@@ -2157,9 +3050,9 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
       '<div class="plan-modal" role="dialog" aria-modal="true" aria-label="خطتك المخصصة">' +
         '<div class="plan-head">' +
           '<h3>' + svg(IC.bolt, 2.2) + ' خطة مذاكرة مخصصة لك</h3>' +
-          '<p>مبنية على إجاباتك + الوقت المتبقي فعلًا حتى لجنة السبت 16 يناير 2027م</p>' +
+          '<p>مبنية على إجاباتك + الوقت المتبقي فعلًا + تدريب يومي في لعبة حسام اللغة العربية 3D</p>' +
           '<button class="x" type="button" aria-label="إغلاق">✕</button>' +
-          '<div class="plan-steps"><span class="st on" data-st="1">1 · تحديد المستوى</span><span class="st" data-st="2">2 · خطتك</span></div>' +
+          '<div class="plan-steps"><span class="st on" data-st="1">1 · تحديد المستوى</span><span class="st" data-st="2">2 · خطتك + اللعبة</span></div>' +
         '</div>' +
         '<div class="plan-body"></div>' +
       '</div>';
@@ -2192,10 +3085,29 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
     document.body.classList.remove('plan-open');
   }
 
-  /* ---------- شاشة الأسئلة ---------- */
+  /* ---------- شاشة الأسئلة (مع ربط تسجيل الطالب إن لم يسجل بعد) ---------- */
   function renderQuestions() {
     setStep(1);
+    var u = window.ggGetUser ? window.ggGetUser() : null;
     var h = '';
+
+    if (u && u.fullName) {
+      h += '<div class="modal-reg-ok">' +
+           '<span>✅ مسجّل باسم: <b>' + u.fullName + '</b> (' + (u.role || 'طالب') + ')</span>' +
+           '<span style="font-size:12px;opacity:.85">ستُرسل نتيجتك للمتابعة تلقائيًا</span>' +
+           '</div>';
+    } else {
+      h += '<div class="modal-reg-box">' +
+           '<h4>👤 بيانات سريعة قبل تحديد المستوى (تصل لمعلمك لمتابعة خطتك)</h4>' +
+           '<div class="modal-reg-grid">' +
+             '<select id="mqRole"><option value="طالب">الصفة: طالب</option><option value="ولي أمر">الصفة: ولي أمر</option></select>' +
+             '<input type="text" id="mqName" placeholder="الاسم الكامل *">' +
+             '<input type="tel" id="mqPhone" placeholder="رقم الواتساب (01xxxxxxxxx) *" dir="ltr" style="text-align:right">' +
+             '<input type="text" id="mqSchool" placeholder="المحافظة / المدرسة (اختياري)">' +
+           '</div>' +
+           '</div>';
+    }
+
     QUESTIONS.forEach(function (q) {
       h += '<div class="pq"><div class="qt"><span class="n">' + q.n + '</span> ' + q.q + '</div>';
       if (q.hint) h += '<div class="hint">' + q.hint + '</div>';
@@ -2208,8 +3120,8 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
       });
       h += '</div></div>';
     });
-    h += '<div class="plan-warn" id="planWarn">أكمل الأسئلة المطلوبة (المستوى، الوقت، النماذج) أولًا ✓</div>';
-    h += '<button class="plan-go" id="planGo" type="button">' + svg(IC.target, 2.2) + ' أنشئ خطتي الآن</button>';
+    h += '<div class="plan-warn" id="planWarn">أكمل الأسئلة المطلوبة (والاسم ورقم الواتساب) أولًا ✓</div>';
+    h += '<button class="plan-go" id="planGo" type="button">' + svg(IC.target, 2.2) + ' أنشئ خطتي المرتبطة بلعبة حسام الآن</button>';
     els.body.innerHTML = h;
 
     els.body.querySelectorAll('.popts').forEach(function (box) {
@@ -2225,7 +3137,34 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
         document.getElementById('planWarn').classList.remove('show');
       });
     });
+
     document.getElementById('planGo').addEventListener('click', function () {
+      // حفظ التسجيل السريع إن لم يكن مسجلًا
+      var curUser = window.ggGetUser ? window.ggGetUser() : null;
+      if (!curUser || !curUser.fullName) {
+        var mqName = (document.getElementById('mqName').value || '').trim();
+        var mqPhone = (document.getElementById('mqPhone').value || '').trim();
+        var mqRole = document.getElementById('mqRole').value || 'طالب';
+        var mqSchool = (document.getElementById('mqSchool').value || '').trim();
+        if (mqName.length < 3 || mqPhone.replace(/\D/g, '').length < 9) {
+          var warn = document.getElementById('planWarn');
+          warn.textContent = 'يرجى كتابة الاسم الكامل ورقم الواتساب الصحيح أولًا ✓';
+          warn.classList.add('show');
+          return;
+        }
+        if (window.ggSaveUser) {
+          window.ggSaveUser({
+            role: mqRole,
+            fullName: mqName,
+            studentName: mqName,
+            phone: mqPhone,
+            parentPhone: '',
+            school: mqSchool
+          });
+          if (window.ggRenderUserViews) window.ggRenderUserViews();
+        }
+      }
+
       var a = {};
       var ok = true;
       els.body.querySelectorAll('.popts').forEach(function (box) {
@@ -2236,9 +3175,30 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
         var q = QUESTIONS.filter(function (x) { return x.id === id; })[0];
         if (q.required && !a[id]) ok = false;
       });
-      if (!ok) { document.getElementById('planWarn').classList.add('show'); return; }
+      if (!ok) {
+        var warn2 = document.getElementById('planWarn');
+        warn2.textContent = 'أكمل الأسئلة المطلوبة (المستوى، الوقت، النماذج) أولًا ✓';
+        warn2.classList.add('show');
+        return;
+      }
+
       answers = a;
       try { localStorage.setItem(STORE, JSON.stringify(a)); } catch (e) {}
+
+      // إرسال بيانات تحديد المستوى إلى Google Sheets
+      var weak = pickWeak(a);
+      if (window.ggSendToSheets) {
+        window.ggSendToSheets('placement', {
+          levelAr: levelName(a.level),
+          branchesAr: (a.branches && a.branches.length)
+            ? a.branches.map(function (k) { return BRANCHES[k].name; }).join('، ')
+            : 'تلقائي حسب المستوى',
+          dailyMin: parseInt(a.daily, 10),
+          modelsAr: modelsName(a.models),
+          priorityAr: weak.map(function (k) { return BRANCHES[k].name; }).join('، ')
+        });
+      }
+
       renderPlan(a);
     });
     els.body.scrollIntoView({ block: 'nearest' });
@@ -2248,15 +3208,19 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
   function renderPlan(a) {
     setStep(2);
     var p = buildPlan(a);
+    var gameUrl = getGameUrl();
     var h = '';
 
     if (p.days <= 0) {
       h = '<div class="pnote-end" style="font-size:17px; padding:26px;">انطلقت اللجنة اليوم — بالتوفيق! 🌙<br>راجع «دفتر الأخطاء» وارتاح.</div>' +
-          '<div class="plan-actions"><button class="pa linkx" data-act="again" type="button">إغلاق</button></div>';
+          '<div class="plan-actions"><button class="pa linkx" data-act="close" type="button">إغلاق</button></div>';
       els.body.innerHTML = h;
       bindActions();
       return;
     }
+
+    var gameRow = p.daily.filter(function (r) { return r.isGame; })[0];
+    var gMin = gameRow ? gameRow.min : 15;
 
     h += '<div class="pchips">' +
       '<span class="pchip warm">' + svg(IC.cal) + ' ' + p.days + ' يومًا متبقية حتى الامتحان</span>' +
@@ -2264,6 +3228,22 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
       '<span class="pchip">' + svg(IC.list) + ' ' + p.phases.length + ' مراحل مرتّبة بالتاريخ</span>' +
       '<span class="pchip warm">' + svg(IC.target) + ' أولويتك: ' + p.weak.map(function (k) { return BRANCHES[k].name; }).join('، ') + '</span>' +
       '<span class="pchip">مستواك: ' + levelName(p.level) + '</span>' +
+    '</div>';
+
+    /* بطاقة الانتقال المباشر إلى لعبة حسام اللغة العربية 3D */
+    h += '<div class="game-plan-card">' +
+      '<div>' +
+        '<h4>🎮 حصة يومية مقترحة في خطتك: لعبة حسام اللغة العربية 3D (' + gMin + ' دقيقة)</h4>' +
+        '<p>خُصِّص لك <b>' + gMin + ' دقيقة يوميًا</b> للتدريب التفاعلي مباشرة على رابط اللعبة في <b>' + p.weak.map(function (k) { return BRANCHES[k].name; }).join(' و') + '</b> (بنك الأسئلة + سبورة الخط + تحدي فارس الحسام).</p>' +
+      '</div>' +
+      '<a class="game-launch-btn" id="planGameLaunch" href="' + gameUrl + '" target="_blank" rel="noopener noreferrer">' +
+        '<svg viewBox="0 0 64 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+          '<path d="M18 8H46C52.5 8 57.5 13 59.2 20.5L61.4 31.8C62.2 36.2 59.3 40.5 55.1 41.2C52.3 41.7 49.5 40.3 47.9 37.8L43.5 31H20.5L16.1 37.8C14.5 40.3 11.7 41.7 8.9 41.2C4.7 40.5 1.8 36.2 2.6 31.8L4.8 20.5C6.5 13 11.5 8 18 8Z" fill="#2A3348" stroke="#64748B" stroke-width="2.2"/>' +
+          '<path d="M17 16V26M12 21H22" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>' +
+          '<circle cx="46" cy="16.5" r="2.5" fill="#10B981"/><circle cx="51" cy="21" r="2.5" fill="#EF4444"/><circle cx="46" cy="25.5" r="2.5" fill="#3B82F6"/><circle cx="41" cy="21" r="2.5" fill="#EC4899"/>' +
+        '</svg>' +
+        '<span>افتح اللعبة مباشرة ↗</span>' +
+      '</a>' +
     '</div>';
 
     h += '<div class="psec-t"><span class="ic">' + svg(IC.cal) + '</span> مراحل خطتك بالتواريخ</div>';
@@ -2276,19 +3256,23 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
         '</ul>' + (ph.note ? '<div class="pn">💡 ' + ph.note + '</div>' : '') + '</div>';
     });
 
-    h += '<div class="psec-t"><span class="ic">' + svg(IC.clock) + '</span> جدول اليوم النموذجي — ' + p.dailyMin + ' دقيقة</div>';
+    h += '<div class="psec-t"><span class="ic">' + svg(IC.clock) + '</span> جدول اليوم النموذجي — ' + p.dailyMin + ' دقيقة (يشمل اللعبة)</div>';
     var maxMin = Math.max.apply(null, p.daily.map(function (r) { return r.min; }));
     h += '<div class="pday">' + p.daily.map(function (r) {
-      return '<div class="pday-row' + (r.weak ? ' weak' : '') + '">' +
-        '<span class="pn2">' + r.name + (r.weak ? '<span class="wtag">أولوية</span>' : '') + '</span>' +
-        '<span class="track2"><span class="fill2" style="--bv:' + (r.weak ? '#C08552' : '#4E7B6A') + '" data-w="' + Math.round(r.min / maxMin * 100) + '"></span></span>' +
+      var barColor = r.isGame ? '#C08552' : (r.weak ? '#C08552' : '#4E7B6A');
+      var extraBadge = r.isGame
+        ? '<a class="pday-game-link" href="' + gameUrl + '" target="_blank" rel="noopener noreferrer">🎮 افتح اللعبة ↗</a>'
+        : (r.weak ? '<span class="wtag">أولوية</span>' : '');
+      return '<div class="pday-row' + (r.weak ? ' weak' : '') + (r.isGame ? ' game-row' : '') + '">' +
+        '<span class="pn2">' + r.name + extraBadge + '</span>' +
+        '<span class="track2"><span class="fill2" style="--bv:' + barColor + '" data-w="' + Math.round(r.min / maxMin * 100) + '"></span></span>' +
         '<span class="mv">' + r.min + ' د</span></div>';
     }).join('') + '</div>';
 
     h += '<div class="psec-t"><span class="ic">' + svg(IC.bolt) + '</span> ابدأ الآن — أول خطوات اليوم</div>';
     h += '<div class="pfirst"><ol>' + p.first.map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ol></div>';
 
-    h += '<div class="pnote-end">خطتك مبنية على الدليل الذهبي نفسه — كل مرحلة مرتبطة بأقسامه. ' +
+    h += '<div class="pnote-end">خطتك مبنية على الدليل الذهبي ومدعومة بـ<b>لعبة حسام اللغة العربية 3D</b>. ' +
          'الالتزام بها ' + (p.days >= 20 ? 'من اليوم الأول' : 'من اليوم') + ' = الدرجة النهائية <b>40/40</b> في المتناول بإذن الله.</div>';
 
     h += '<div class="pgoto">' +
@@ -2304,7 +3288,6 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
     '</div>';
 
     els.body.innerHTML = h;
-    /* تحريك الأشرطة */
     requestAnimationFrame(function () {
       setTimeout(function () {
         els.body.querySelectorAll('.fill2').forEach(function (f) { f.style.width = f.dataset.w + '%'; });
@@ -2315,6 +3298,17 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
   }
 
   function bindActions() {
+    var gameBtn = document.getElementById('planGameLaunch');
+    if (gameBtn) {
+      gameBtn.addEventListener('click', function () {
+        if (window.ggTrackGameClick) window.ggTrackGameClick('بطاقة الخطة المخصصة');
+      });
+    }
+    els.body.querySelectorAll('.pday-game-link').forEach(function (a) {
+      a.addEventListener('click', function () {
+        if (window.ggTrackGameClick) window.ggTrackGameClick('الجدول اليومي');
+      });
+    });
     els.body.querySelectorAll('[data-act]').forEach(function (b) {
       b.addEventListener('click', function () {
         var act = b.dataset.act;
@@ -2340,7 +3334,6 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
     });
   }
 
-  /* ---------- الإقلاع ---------- */
   document.addEventListener('DOMContentLoaded', function () {
     var btn = document.getElementById('startPlan');
     if (!btn) return;
@@ -2351,7 +3344,6 @@ a, button, label, summary, .popt, .tab, .rm, .task, .week, .acc-body{
     btn.addEventListener('click', open);
   });
 })();
-
 </script>
 </body>
 </html>
